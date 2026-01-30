@@ -1,0 +1,339 @@
+[0.010s] Invoking command in '/home/hj/handeye_tf_calib/build/handeye_tf_calib': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hj/handeye_tf_calib -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hj/handeye_tf_calib/install/handeye_tf_calib
+[0.022s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.166s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.174s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.209s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.211s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.215s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.221s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.230s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.253s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.254s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.357s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.397s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.417s] -- Found tf2: 0.25.16 (/opt/ros/humble/share/tf2/cmake)
+[0.420s] -- Found tf2_ros: 0.25.16 (/opt/ros/humble/share/tf2_ros/cmake)
+[0.484s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[0.491s] -- Found image_transport: 3.1.12 (/opt/ros/humble/share/image_transport/cmake)
+[0.577s] -- Configuring done
+[0.595s] -- Generating done
+[0.599s] -- Build files have been written to: /home/hj/handeye_tf_calib/build/handeye_tf_calib
+[0.609s] Invoked command in '/home/hj/handeye_tf_calib/build/handeye_tf_calib' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hj/handeye_tf_calib -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hj/handeye_tf_calib/install/handeye_tf_calib
+[0.611s] Invoking command in '/home/hj/handeye_tf_calib/build/handeye_tf_calib': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hj/handeye_tf_calib/build/handeye_tf_calib -- -j16 -l16
+[0.667s] Consolidate compiler generated dependencies of target handeye_tf_node
+[0.690s] [ 50%] Building CXX object CMakeFiles/handeye_tf_node.dir/src/handeye_tf_node.cpp.o
+[5.176s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp: In function ‘void mouse_callback(int, int, int, int, void*)’:
+[5.176s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:65:22: error: invalid use of incomplete type ‘class HandEyeTfNode’
+[5.176s]    65 |       g_node_instance->on_mouse_click(x, y);
+[5.176s]       |                      ^~
+[5.176s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:58:7: note: forward declaration of ‘class HandEyeTfNode’
+[5.176s]    58 | class HandEyeTfNode;
+[5.176s]       |       ^~~~~~~~~~~~~
+[5.176s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:61:50: warning: unused parameter ‘flags’ [-Wunused-parameter]
+[5.177s]    61 | void mouse_callback(int event, int x, int y, int flags, void* userdata)
+[5.177s]       |                                              ~~~~^~~~~
+[5.177s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:61:63: warning: unused parameter ‘userdata’ [-Wunused-parameter]
+[5.177s]    61 | void mouse_callback(int event, int x, int y, int flags, void* userdata)
+[5.177s]       |                                                         ~~~~~~^~~~~~~~
+[5.177s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp: At global scope:
+[5.177s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:552:2: error: expected ‘}’ at end of input
+[5.177s]   552 | }
+[5.177s]       |  ^
+[5.177s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:71:1: note: to match this ‘{’
+[5.177s]    71 | {
+[5.177s]       | ^
+[5.177s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp: In constructor ‘HandEyeTfNode::HandEyeTfNode()’:
+[5.177s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:75:5: error: class ‘HandEyeTfNode’ does not have any field named ‘tf_buffer_’
+[5.177s]    75 |     tf_buffer_(this->get_clock()),
+[5.177s]       |     ^~~~~~~~~~
+[5.177s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:76:5: error: class ‘HandEyeTfNode’ does not have any field named ‘tf_listener_’
+[5.177s]    76 |     tf_listener_(tf_buffer_)
+[5.177s]       |     ^~~~~~~~~~~~
+[5.184s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:76:18: error: ‘tf_buffer_’ was not declared in this scope
+[5.184s]    76 |     tf_listener_(tf_buffer_)
+[5.184s]       |                  ^~~~~~~~~~
+[5.195s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:81:5: error: ‘image_topic_’ was not declared in this scope
+[5.195s]    81 |     image_topic_ = declare_parameter<std::string>("image_topic", "/image_raw");
+[5.195s]       |     ^~~~~~~~~~~~
+[5.208s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:82:5: error: ‘camera_info_topic_’ was not declared in this scope
+[5.208s]    82 |     camera_info_topic_ = declare_parameter<std::string>("camera_info_topic", "/camera_info");
+[5.209s]       |     ^~~~~~~~~~~~~~~~~~
+[5.219s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:85:5: error: ‘world_frame_’ was not declared in this scope
+[5.220s]    85 |     world_frame_ = declare_parameter<std::string>("world_frame", "world");
+[5.220s]       |     ^~~~~~~~~~~~
+[5.230s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:86:5: error: ‘gimbal_frame_’ was not declared in this scope
+[5.230s]    86 |     gimbal_frame_ = declare_parameter<std::string>("gimbal_frame", "gimbal_link");
+[5.230s]       |     ^~~~~~~~~~~~~
+[5.240s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:87:5: error: ‘camera_frame_’ was not declared in this scope
+[5.240s]    87 |     camera_frame_ = declare_parameter<std::string>("camera_frame", "camera_link");
+[5.240s]       |     ^~~~~~~~~~~~~
+[5.250s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:88:5: error: ‘board_frame_’ was not declared in this scope
+[5.250s]    88 |     board_frame_  = declare_parameter<std::string>("board_frame",  "calibration_board");
+[5.250s]       |     ^~~~~~~~~~~~
+[5.264s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:91:5: error: ‘target_type_’ was not declared in this scope
+[5.264s]    91 |     target_type_ = declare_parameter<std::string>("target_type", "chessboard"); // chessboard|circles
+[5.264s]       |     ^~~~~~~~~~~~
+[5.279s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:92:5: error: ‘pattern_cols_’ was not declared in this scope
+[5.279s]    92 |     pattern_cols_ = declare_parameter<int>("pattern_cols", 9);
+[5.279s]       |     ^~~~~~~~~~~~~
+[5.298s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:93:5: error: ‘pattern_rows_’ was not declared in this scope
+[5.298s]    93 |     pattern_rows_ = declare_parameter<int>("pattern_rows", 6);
+[5.298s]       |     ^~~~~~~~~~~~~
+[5.318s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:96:5: error: ‘square_size_mm_’ was not declared in this scope
+[5.318s]    96 |     square_size_mm_ = declare_parameter<double>("square_size_mm", 25.0);
+[5.318s]       |     ^~~~~~~~~~~~~~~
+[5.345s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:97:5: error: ‘center_distance_mm_’ was not declared in this scope
+[5.345s]    97 |     center_distance_mm_ = declare_parameter<double>("center_distance_mm", 20.0);
+[5.345s]       |     ^~~~~~~~~~~~~~~~~~~
+[5.357s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:100:5: error: ‘show_debug_’ was not declared in this scope
+[5.357s]   100 |     show_debug_ = declare_parameter<bool>("show_debug", true);
+[5.358s]       |     ^~~~~~~~~~~
+[5.371s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:101:5: error: ‘min_samples_’ was not declared in this scope
+[5.371s]   101 |     min_samples_ = declare_parameter<int>("min_samples", 20);
+[5.372s]       |     ^~~~~~~~~~~~
+[5.387s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:102:5: error: ‘tf_timeout_ms_’ was not declared in this scope
+[5.387s]   102 |     tf_timeout_ms_ = declare_parameter<int>("tf_timeout_ms", 50);
+[5.387s]       |     ^~~~~~~~~~~~~~
+[5.408s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:103:5: error: ‘auto_save_enabled_’ was not declared in this scope
+[5.409s]   103 |     auto_save_enabled_ = declare_parameter<bool>("auto_save_enabled", false);
+[5.409s]       |     ^~~~~~~~~~~~~~~~~~
+[5.429s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:106:5: error: ‘output_yaml_’ was not declared in this scope
+[5.429s]   106 |     output_yaml_ = declare_parameter<std::string>("output_yaml", "/tmp/handeye_result.yaml");
+[5.429s]       |     ^~~~~~~~~~~~
+[5.438s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:109:5: error: ‘img_sub_’ was not declared in this scope; did you mean ‘_mm_sub_ss’?
+[5.438s]   109 |     img_sub_.subscribe(this, image_topic_, rmw_qos_profile_sensor_data);
+[5.438s]       |     ^~~~~~~~
+[5.438s]       |     _mm_sub_ss
+[5.450s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:110:5: error: ‘info_sub_’ was not declared in this scope
+[5.450s]   110 |     info_sub_.subscribe(this, camera_info_topic_, rmw_qos_profile_sensor_data);
+[5.450s]       |     ^~~~~~~~~
+[5.459s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:114:5: error: ‘sync_’ was not declared in this scope; did you mean ‘sync’?
+[5.459s]   114 |     sync_ = std::make_shared<message_filters::Synchronizer<SyncPolicy>>(
+[5.459s]       |     ^~~~~
+[5.459s]       |     sync
+[5.519s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:120:5: error: ‘gui_thread_’ was not declared in this scope
+[5.520s]   120 |     gui_thread_ = std::thread(&HandEyeTfNode::gui_loop, this);
+[5.520s]       |     ^~~~~~~~~~~
+[5.520s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:120:47: error: ‘gui_loop’ is not a member of ‘HandEyeTfNode’
+[5.520s]   120 |     gui_thread_ = std::thread(&HandEyeTfNode::gui_loop, this);
+[5.520s]       |                                               ^~~~~~~~
+[5.531s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp: In destructor ‘virtual HandEyeTfNode::~HandEyeTfNode()’:
+[5.531s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:130:5: error: ‘should_exit_’ was not declared in this scope
+[5.531s]   130 |     should_exit_ = true;
+[5.531s]       |     ^~~~~~~~~~~~
+[5.541s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:131:9: error: ‘gui_thread_’ was not declared in this scope
+[5.541s]   131 |     if (gui_thread_.joinable()) {
+[5.541s]       |         ^~~~~~~~~~~
+[5.551s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp: In member function ‘void HandEyeTfNode::callback(const ConstSharedPtr&, const ConstSharedPtr&)’:
+[5.551s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:147:9: error: ‘calibrated_’ was not declared in this scope
+[5.551s]   147 |     if (calibrated_) return;
+[5.551s]       |         ^~~~~~~~~~~
+[5.565s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:159:40: error: ‘display_mutex_’ was not declared in this scope
+[5.566s]   159 |       std::lock_guard<std::mutex> lock(display_mutex_);
+[5.566s]       |                                        ^~~~~~~~~~~~~~
+[5.576s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:160:7: error: ‘current_img_’ was not declared in this scope
+[5.576s]   160 |       current_img_ = img.clone();
+[5.577s]       |       ^~~~~~~~~~~~
+[5.589s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:161:7: error: ‘current_img_msg_’ was not declared in this scope
+[5.589s]   161 |       current_img_msg_ = img_msg;
+[5.589s]       |       ^~~~~~~~~~~~~~~~
+[5.600s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:162:7: error: ‘current_info_msg_’ was not declared in this scope
+[5.600s]   162 |       current_info_msg_ = info_msg;
+[5.601s]       |       ^~~~~~~~~~~~~~~~~
+[5.614s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:166:10: error: ‘detection_in_progress_’ was not declared in this scope
+[5.614s]   166 |     if (!detection_in_progress_.exchange(true, std::memory_order_acq_rel)) {
+[5.614s]       |          ^~~~~~~~~~~~~~~~~~~~~~
+[5.623s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp: In member function ‘void HandEyeTfNode::process_frame(const cv::Mat&, const ConstSharedPtr&)’:
+[5.623s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:175:9: error: ‘calibrated_’ was not declared in this scope
+[5.624s]   175 |     if (calibrated_) return;
+[5.624s]       |         ^~~~~~~~~~~
+[5.633s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:188:33: error: ‘pattern_cols_’ was not declared in this scope
+[5.633s]   188 |     const cv::Size pattern_size(pattern_cols_, pattern_rows_);
+[5.633s]       |                                 ^~~~~~~~~~~~~
+[5.642s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:188:48: error: ‘pattern_rows_’ was not declared in this scope
+[5.642s]   188 |     const cv::Size pattern_size(pattern_cols_, pattern_rows_);
+[5.642s]       |                                                ^~~~~~~~~~~~~
+[5.655s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:202:9: error: ‘target_type_’ was not declared in this scope
+[5.656s]   202 |     if (target_type_ == "chessboard") {
+[5.656s]       |         ^~~~~~~~~~~~
+[5.672s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:230:40: error: ‘display_mutex_’ was not declared in this scope
+[5.672s]   230 |       std::lock_guard<std::mutex> lock(display_mutex_);
+[5.672s]       |                                        ^~~~~~~~~~~~~~
+[5.687s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:231:7: error: ‘last_detection_ok_’ was not declared in this scope
+[5.687s]   231 |       last_detection_ok_ = ok;
+[5.688s]       |       ^~~~~~~~~~~~~~~~~~
+[5.700s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:232:7: error: ‘last_pts2d_’ was not declared in this scope
+[5.700s]   232 |       last_pts2d_ = pts2d;
+[5.700s]       |       ^~~~~~~~~~~
+[5.719s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:236:7: error: ‘detection_in_progress_’ was not declared in this scope
+[5.719s]   236 |       detection_in_progress_.store(false, std::memory_order_rel);
+[5.719s]       |       ^~~~~~~~~~~~~~~~~~~~~~
+[5.720s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:236:48: error: ‘memory_order_rel’ is not a member of ‘std’; did you mean ‘memory_order_release’?
+[5.720s]   236 |       detection_in_progress_.store(false, std::memory_order_rel);
+[5.720s]       |                                                ^~~~~~~~~~~~~~~~
+[5.720s]       |                                                memory_order_release
+[5.727s] In file included from /opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24,
+[5.727s]                  from /opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40,
+[5.727s]                  from /opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24,
+[5.727s]                  from /opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20,
+[5.727s]                  from /opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25,
+[5.727s]                  from /opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18,
+[5.727s]                  from /opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20,
+[5.728s]                  from /opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37,
+[5.728s]                  from /opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25,
+[5.728s]                  from /opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21,
+[5.728s]                  from /opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155,
+[5.728s]                  from /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:1:
+[5.728s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:241:17: error: ‘rvecs_’ was not declared in this scope
+[5.728s]   241 |                 rvecs_.size(), min_samples_);
+[5.728s]       |                 ^~~~~~
+[5.737s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:241:32: error: ‘min_samples_’ was not declared in this scope
+[5.737s]   241 |                 rvecs_.size(), min_samples_);
+[5.737s]       |                                ^~~~~~~~~~~~
+[5.761s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:243:5: error: ‘detection_in_progress_’ was not declared in this scope
+[5.761s]   243 |     detection_in_progress_.store(false, std::memory_order_rel);
+[5.761s]       |     ^~~~~~~~~~~~~~~~~~~~~~
+[5.763s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:243:46: error: ‘memory_order_rel’ is not a member of ‘std’; did you mean ‘memory_order_release’?
+[5.763s]   243 |     detection_in_progress_.store(false, std::memory_order_rel);
+[5.763s]       |                                              ^~~~~~~~~~~~~~~~
+[5.763s]       |                                              memory_order_release
+[5.782s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp: In member function ‘void HandEyeTfNode::do_calibrate_and_save()’:
+[5.782s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:248:38: error: ‘samples_mutex_’ was not declared in this scope
+[5.782s]   248 |     std::lock_guard<std::mutex> lock(samples_mutex_);
+[5.782s]       |                                      ^~~~~~~~~~~~~~
+[5.790s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:255:9: error: ‘rvecs_’ was not declared in this scope
+[5.790s]   255 |         rvecs_, tvecs_,
+[5.790s]       |         ^~~~~~
+[5.798s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:255:17: error: ‘tvecs_’ was not declared in this scope
+[5.798s]   255 |         rvecs_, tvecs_,
+[5.798s]       |                 ^~~~~~
+[5.819s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:256:9: error: ‘R_world2gimbal_list_’ was not declared in this scope
+[5.819s]   256 |         R_world2gimbal_list_, t_world2gimbal_list_,
+[5.819s]       |         ^~~~~~~~~~~~~~~~~~~~
+[5.835s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:256:31: error: ‘t_world2gimbal_list_’ was not declared in this scope
+[5.835s]   256 |         R_world2gimbal_list_, t_world2gimbal_list_,
+[5.835s]       |                               ^~~~~~~~~~~~~~~~~~~~
+[5.851s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:287:51: error: ‘world_frame_’ was not declared in this scope
+[5.851s]   287 |     out << YAML::Key << "world" << YAML::Value << world_frame_;
+[5.851s]       |                                                   ^~~~~~~~~~~~
+[5.863s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:288:52: error: ‘gimbal_frame_’ was not declared in this scope
+[5.863s]   288 |     out << YAML::Key << "gimbal" << YAML::Value << gimbal_frame_;
+[5.863s]       |                                                    ^~~~~~~~~~~~~
+[5.872s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:289:52: error: ‘camera_frame_’ was not declared in this scope
+[5.872s]   289 |     out << YAML::Key << "camera" << YAML::Value << camera_frame_;
+[5.872s]       |                                                    ^~~~~~~~~~~~~
+[5.881s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:290:51: error: ‘board_frame_’ was not declared in this scope
+[5.881s]   290 |     out << YAML::Key << "board" << YAML::Value << board_frame_;
+[5.881s]       |                                                   ^~~~~~~~~~~~
+[5.892s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:294:50: error: ‘target_type_’ was not declared in this scope
+[5.892s]   294 |     out << YAML::Key << "type" << YAML::Value << target_type_;
+[5.892s]       |                                                  ^~~~~~~~~~~~
+[5.914s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:295:58: error: ‘pattern_cols_’ was not declared in this scope
+[5.914s]   295 |     out << YAML::Key << "pattern_cols" << YAML::Value << pattern_cols_;
+[5.914s]       |                                                          ^~~~~~~~~~~~~
+[5.926s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:296:58: error: ‘pattern_rows_’ was not declared in this scope
+[5.926s]   296 |     out << YAML::Key << "pattern_rows" << YAML::Value << pattern_rows_;
+[5.926s]       |                                                          ^~~~~~~~~~~~~
+[5.940s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:298:62: error: ‘square_size_mm_’ was not declared in this scope
+[5.940s]   298 |       out << YAML::Key << "square_size_mm" << YAML::Value << square_size_mm_;
+[5.940s]       |                                                              ^~~~~~~~~~~~~~~
+[5.955s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:300:66: error: ‘center_distance_mm_’ was not declared in this scope
+[5.955s]   300 |       out << YAML::Key << "center_distance_mm" << YAML::Value << center_distance_mm_;
+[5.955s]       |                                                                  ^~~~~~~~~~~~~~~~~~~
+[5.965s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:311:63: error: ‘rvecs_’ was not declared in this scope
+[5.966s]   311 |     out << YAML::Key << "samples_used" << YAML::Value << (int)rvecs_.size();
+[5.966s]       |                                                               ^~~~~~
+[5.977s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:316:21: error: ‘output_yaml_’ was not declared in this scope
+[5.977s]   316 |     std::ofstream f(output_yaml_);
+[5.977s]       |                     ^~~~~~~~~~~~
+[5.988s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:320:5: error: ‘calibrated_’ was not declared in this scope
+[5.988s]   320 |     calibrated_ = true;
+[5.988s]       |     ^~~~~~~~~~~
+[5.989s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:324:27: warning: empty parentheses were disambiguated as a function declaration [-Wvexing-parse]
+[5.989s]   324 |   bool save_current_sample()
+[5.989s]       |                           ^~
+[5.989s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:324:27: note: remove parentheses to default-initialize a variable
+[5.990s]   324 |   bool save_current_sample()
+[5.990s]       |                           ^~
+[5.990s]       |                           --
+[5.990s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:324:27: note: or replace parentheses with braces to value-initialize a variable
+[5.990s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:325:3: error: a function-definition is not allowed here before ‘{’ token
+[5.990s]   325 |   {
+[5.990s]       |   ^
+[5.990s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:421:3: error: a function-definition is not allowed here before ‘{’ token
+[5.991s]   421 |   {
+[5.991s]       |   ^
+[5.991s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:501:1: error: expected primary-expression before ‘private’
+[5.991s]   501 | private:
+[5.991s]       | ^~~~~~~
+[5.991s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:516:19: error: no matching function for call to ‘tf2_ros::Buffer::Buffer()’
+[5.991s]   516 |   tf2_ros::Buffer tf_buffer_;
+[5.991s]       |                   ^~~~~~~~~~
+[5.991s] In file included from /opt/ros/humble/include/tf2_ros/tf2_ros/buffer.h:35,
+[5.991s]                  from /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:13:
+[5.991s] /opt/ros/humble/include/tf2_ros/tf2_ros/buffer.hpp:73:18: note: candidate: ‘tf2_ros::Buffer::Buffer(rclcpp::Clock::SharedPtr, tf2::Duration, rclcpp::Node::SharedPtr)’
+[5.991s]    73 |   TF2_ROS_PUBLIC Buffer(
+[5.992s]       |                  ^~~~~~
+[5.992s] /opt/ros/humble/include/tf2_ros/tf2_ros/buffer.hpp:73:18: note:   candidate expects 3 arguments, 0 provided
+[5.992s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:517:30: error: no matching function for call to ‘tf2_ros::TransformListener::TransformListener()’
+[5.992s]   517 |   tf2_ros::TransformListener tf_listener_;
+[5.992s]       |                              ^~~~~~~~~~~~
+[5.992s] In file included from /opt/ros/humble/include/tf2_ros/tf2_ros/transform_listener.h:35,
+[5.992s]                  from /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:14:
+[5.992s] /opt/ros/humble/include/tf2_ros/tf2_ros/transform_listener.hpp:90:3: note: candidate: ‘template<class NodeT, class AllocatorT> tf2_ros::TransformListener::TransformListener(tf2::BufferCore&, NodeT&&, bool, const rclcpp::QoS&, const rclcpp::QoS&, const rclcpp::SubscriptionOptionsWithAllocator<AllocatorT>&, const rclcpp::SubscriptionOptionsWithAllocator<AllocatorT>&)’
+[5.992s]    90 |   TransformListener(
+[5.992s]       |   ^~~~~~~~~~~~~~~~~
+[5.992s] /opt/ros/humble/include/tf2_ros/tf2_ros/transform_listener.hpp:90:3: note:   template argument deduction/substitution failed:
+[5.993s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:517:30: note:   candidate expects 7 arguments, 0 provided
+[5.993s]   517 |   tf2_ros::TransformListener tf_listener_;
+[5.993s]       |                              ^~~~~~~~~~~~
+[5.993s] In file included from /opt/ros/humble/include/tf2_ros/tf2_ros/transform_listener.h:35,
+[5.993s]                  from /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:14:
+[5.993s] /opt/ros/humble/include/tf2_ros/tf2_ros/transform_listener.hpp:87:12: note: candidate: ‘tf2_ros::TransformListener::TransformListener(tf2::BufferCore&, bool)’
+[5.993s]    87 |   explicit TransformListener(tf2::BufferCore & buffer, bool spin_thread = true);
+[5.993s]       |            ^~~~~~~~~~~~~~~~~
+[5.993s] /opt/ros/humble/include/tf2_ros/tf2_ros/transform_listener.hpp:87:12: note:   candidate expects 2 arguments, 0 provided
+[6.181s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:506:7: warning: unused variable ‘pattern_cols_’ [-Wunused-variable]
+[6.181s]   506 |   int pattern_cols_{9}, pattern_rows_{6};
+[6.182s]       |       ^~~~~~~~~~~~~
+[6.182s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:506:25: warning: unused variable ‘pattern_rows_’ [-Wunused-variable]
+[6.182s]   506 |   int pattern_cols_{9}, pattern_rows_{6};
+[6.182s]       |                         ^~~~~~~~~~~~~
+[6.182s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:507:10: warning: unused variable ‘square_size_mm_’ [-Wunused-variable]
+[6.182s]   507 |   double square_size_mm_{25.0};
+[6.182s]       |          ^~~~~~~~~~~~~~~
+[6.182s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:508:10: warning: unused variable ‘center_distance_mm_’ [-Wunused-variable]
+[6.182s]   508 |   double center_distance_mm_{20.0};
+[6.182s]       |          ^~~~~~~~~~~~~~~~~~~
+[6.182s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:509:8: warning: unused variable ‘show_debug_’ [-Wunused-variable]
+[6.183s]   509 |   bool show_debug_{true};
+[6.183s]       |        ^~~~~~~~~~~
+[6.183s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:510:7: warning: unused variable ‘min_samples_’ [-Wunused-variable]
+[6.183s]   510 |   int min_samples_{20};
+[6.183s]       |       ^~~~~~~~~~~~
+[6.183s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:511:7: warning: unused variable ‘tf_timeout_ms_’ [-Wunused-variable]
+[6.184s]   511 |   int tf_timeout_ms_{50};
+[6.184s]       |       ^~~~~~~~~~~~~~
+[6.184s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:512:8: warning: unused variable ‘auto_save_enabled_’ [-Wunused-variable]
+[6.184s]   512 |   bool auto_save_enabled_{false};
+[6.185s]       |        ^~~~~~~~~~~~~~~~~~
+[6.185s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:529:8: warning: unused variable ‘calibrated_’ [-Wunused-variable]
+[6.185s]   529 |   bool calibrated_{false};
+[6.185s]       |        ^~~~~~~~~~~
+[6.185s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:542:8: warning: unused variable ‘last_detection_ok_’ [-Wunused-variable]
+[6.185s]   542 |   bool last_detection_ok_{false};
+[6.185s]       |        ^~~~~~~~~~~~~~~~~~
+[6.188s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp: At global scope:
+[6.188s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:552:2: error: expected unqualified-id at end of input
+[6.188s]   552 | }
+[6.189s]       |  ^
+[9.778s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:44:33: warning: ‘std::vector<cv::Point3_<float> > make_object_points_circles_m(int, int, double)’ defined but not used [-Wunused-function]
+[9.779s]    44 | static std::vector<cv::Point3f> make_object_points_circles_m(
+[9.779s]       |                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[9.779s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:31:33: warning: ‘std::vector<cv::Point3_<float> > make_object_points_chessboard_m(int, int, double)’ defined but not used [-Wunused-function]
+[9.779s]    31 | static std::vector<cv::Point3f> make_object_points_chessboard_m(
+[9.779s]       |                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[9.819s] gmake[2]: *** [CMakeFiles/handeye_tf_node.dir/build.make:76：CMakeFiles/handeye_tf_node.dir/src/handeye_tf_node.cpp.o] 错误 1
+[9.819s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/handeye_tf_node.dir/all] 错误 2
+[9.819s] gmake: *** [Makefile:146：all] 错误 2
+[9.821s] Invoked command in '/home/hj/handeye_tf_calib/build/handeye_tf_calib' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hj/handeye_tf_calib/build/handeye_tf_calib -- -j16 -l16

@@ -1,0 +1,37 @@
+Consolidate compiler generated dependencies of target handeye_tf_node
+[ 50%] Building CXX object CMakeFiles/handeye_tf_node.dir/src/handeye_tf_node.cpp.o
+/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp: In function ‘void mouse_callback(int, int, int, int, void*)’:
+/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:58:43: warning: unused parameter ‘x’ [-Wunused-parameter]
+   58 | static void mouse_callback(int event, int x, int y, int flags, void* userdata)
+      |                                       ~~~~^
+/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:58:50: warning: unused parameter ‘y’ [-Wunused-parameter]
+   58 | static void mouse_callback(int event, int x, int y, int flags, void* userdata)
+      |                                              ~~~~^
+/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:58:57: warning: unused parameter ‘flags’ [-Wunused-parameter]
+   58 | static void mouse_callback(int event, int x, int y, int flags, void* userdata)
+      |                                                     ~~~~^~~~~
+/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:58:70: warning: unused parameter ‘userdata’ [-Wunused-parameter]
+   58 | static void mouse_callback(int event, int x, int y, int flags, void* userdata)
+      |                                                                ~~~~~~^~~~~~~~
+[100%] Linking CXX executable handeye_tf_node
+[100%] Built target handeye_tf_node
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/hj/handeye_tf_calib/install/handeye_tf_calib/lib/handeye_tf_calib/handeye_tf_node
+-- Symlinking: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/config/handeye_tf.yaml
+-- Symlinking: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/launch/handeye_tf.launch.py
+-- Symlinking: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/ament_index/resource_index/package_run_dependencies/handeye_tf_calib
+-- Symlinking: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/ament_index/resource_index/parent_prefix_path/handeye_tf_calib
+-- Symlinking: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/environment/ament_prefix_path.sh
+-- Symlinking: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/environment/ament_prefix_path.dsv
+-- Symlinking: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/environment/path.sh
+-- Symlinking: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/environment/path.dsv
+-- Symlinking: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/local_setup.bash
+-- Symlinking: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/local_setup.sh
+-- Symlinking: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/local_setup.zsh
+-- Symlinking: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/local_setup.dsv
+-- Symlinking: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/package.dsv
+-- Symlinking: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/ament_index/resource_index/packages/handeye_tf_calib
+-- Symlinking: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/cmake/handeye_tf_calibConfig.cmake
+-- Symlinking: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/cmake/handeye_tf_calibConfig-version.cmake
+-- Symlinking: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/package.xml

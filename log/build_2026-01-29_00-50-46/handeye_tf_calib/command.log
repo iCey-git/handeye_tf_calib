@@ -1,0 +1,2 @@
+Invoking command in '/home/hj/handeye_tf_calib/build/handeye_tf_calib': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hj/handeye_tf_calib/build/handeye_tf_calib -- -j16 -l16
+Invoked command in '/home/hj/handeye_tf_calib/build/handeye_tf_calib' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hj/handeye_tf_calib/build/handeye_tf_calib -- -j16 -l16

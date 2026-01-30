@@ -1,0 +1,27 @@
+Consolidate compiler generated dependencies of target handeye_tf_node
+[ 50%] Building CXX object CMakeFiles/handeye_tf_node.dir/src/handeye_tf_node.cpp.o
+/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp: In function ‘void mouse_callback(int, int, int, int, void*)’:
+/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:65:22: error: invalid use of incomplete type ‘class HandEyeTfNode’
+   65 |       g_node_instance->on_mouse_click(x, y);
+      |                      ^~
+/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:58:7: note: forward declaration of ‘class HandEyeTfNode’
+   58 | class HandEyeTfNode;
+      |       ^~~~~~~~~~~~~
+/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:61:50: warning: unused parameter ‘flags’ [-Wunused-parameter]
+   61 | void mouse_callback(int event, int x, int y, int flags, void* userdata)
+      |                                              ~~~~^~~~~
+/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:61:63: warning: unused parameter ‘userdata’ [-Wunused-parameter]
+   61 | void mouse_callback(int event, int x, int y, int flags, void* userdata)
+      |                                                         ~~~~~~^~~~~~~~
+/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp: In member function ‘void HandEyeTfNode::process_frame(const cv::Mat&, const ConstSharedPtr&)’:
+/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:236:48: error: ‘memory_order_rel’ is not a member of ‘std’; did you mean ‘memory_order_release’?
+  236 |       detection_in_progress_.store(false, std::memory_order_rel);
+      |                                                ^~~~~~~~~~~~~~~~
+      |                                                memory_order_release
+/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:243:46: error: ‘memory_order_rel’ is not a member of ‘std’; did you mean ‘memory_order_release’?
+  243 |     detection_in_progress_.store(false, std::memory_order_rel);
+      |                                              ^~~~~~~~~~~~~~~~
+      |                                              memory_order_release
+gmake[2]: *** [CMakeFiles/handeye_tf_node.dir/build.make:76：CMakeFiles/handeye_tf_node.dir/src/handeye_tf_node.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/handeye_tf_node.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

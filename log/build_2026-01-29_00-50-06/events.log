@@ -1,0 +1,444 @@
+[0.000000] (-) TimerEvent: {}
+[0.000356] (handeye_tf_calib) JobQueued: {'identifier': 'handeye_tf_calib', 'dependencies': OrderedDict()}
+[0.000471] (handeye_tf_calib) JobStarted: {'identifier': 'handeye_tf_calib'}
+[0.007568] (handeye_tf_calib) JobProgress: {'identifier': 'handeye_tf_calib', 'progress': 'cmake'}
+[0.008186] (handeye_tf_calib) Command: {'cmd': ['/usr/bin/cmake', '/home/hj/handeye_tf_calib', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/hj/handeye_tf_calib/install/handeye_tf_calib'], 'cwd': '/home/hj/handeye_tf_calib/build/handeye_tf_calib', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'hj'), ('LC_TIME', 'zh_CN.UTF-8'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/hj/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'wayland'), ('ALLUSERSPROFILE', '/opt/MVS/MVFG'), ('GIT_ASKPASS', '/snap/code/219/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:'), ('HOME', '/home/hj'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('TERM_PROGRAM_VERSION', '1.108.1'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/219/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/hj/snap/code/common/.cache/immodules/immodules.cache'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/219/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/219/usr/share/code/code'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2418'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=61f178dcbed6bea86e1f70da697a39ee'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hj'), ('_', '/home/hj/.local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'hj'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('HISTCONTROL', 'ignorespace'), ('MVCAM_SDK_PATH', '/opt/MVS'), ('PATH', '/home/hj/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/hj/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/home/hj/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/hj:@/tmp/.ICE-unix/2418,unix/hj:/tmp/.ICE-unix/2418'), ('GTK_EXE_PREFIX', '/snap/code/219/usr'), ('MVCAM_GENICAM_CLPROTOCOL', '/opt/MVS/lib/CLProtocol'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/f0404215_2f07_4fd0_b1c3_a5b55453d4dd'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/219/usr/lib/locale'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/hj/snap/code/219/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.4ASVJ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-6626cd5d1c.sock'), ('GNOME_TERMINAL_SERVICE', ':1.130'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/hj/snap/code/219/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/hj/handeye_tf_calib/build/handeye_tf_calib'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=61f178dcbed6bea86e1f70da697a39ee'), ('XDG_DATA_DIRS', '/home/hj/snap/code/219/.local/share:/home/hj/snap/code/219:/snap/code/219/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('MVCAM_COMMON_RUNENV', '/opt/MVS/lib'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.021907] (handeye_tf_calib) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.099653] (-) TimerEvent: {}
+[0.165870] (handeye_tf_calib) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.174453] (handeye_tf_calib) StdoutLine: {'line': b'-- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.199840] (-) TimerEvent: {}
+[0.208990] (handeye_tf_calib) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.210924] (handeye_tf_calib) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.215090] (handeye_tf_calib) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.221697] (handeye_tf_calib) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.230162] (handeye_tf_calib) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.253027] (handeye_tf_calib) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.254637] (handeye_tf_calib) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.299973] (-) TimerEvent: {}
+[0.357336] (handeye_tf_calib) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.397394] (handeye_tf_calib) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[0.400026] (-) TimerEvent: {}
+[0.417356] (handeye_tf_calib) StdoutLine: {'line': b'-- Found tf2: 0.25.16 (/opt/ros/humble/share/tf2/cmake)\n'}
+[0.419940] (handeye_tf_calib) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.16 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[0.484325] (handeye_tf_calib) StdoutLine: {'line': b'-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)\n'}
+[0.491374] (handeye_tf_calib) StdoutLine: {'line': b'-- Found image_transport: 3.1.12 (/opt/ros/humble/share/image_transport/cmake)\n'}
+[0.500153] (-) TimerEvent: {}
+[0.577080] (handeye_tf_calib) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.595120] (handeye_tf_calib) StdoutLine: {'line': b'-- Generating done\n'}
+[0.599657] (handeye_tf_calib) StdoutLine: {'line': b'-- Build files have been written to: /home/hj/handeye_tf_calib/build/handeye_tf_calib\n'}
+[0.600222] (-) TimerEvent: {}
+[0.609166] (handeye_tf_calib) CommandEnded: {'returncode': 0}
+[0.609985] (handeye_tf_calib) JobProgress: {'identifier': 'handeye_tf_calib', 'progress': 'build'}
+[0.610545] (handeye_tf_calib) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/hj/handeye_tf_calib/build/handeye_tf_calib', '--', '-j16', '-l16'], 'cwd': '/home/hj/handeye_tf_calib/build/handeye_tf_calib', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'hj'), ('LC_TIME', 'zh_CN.UTF-8'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/hj/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'wayland'), ('ALLUSERSPROFILE', '/opt/MVS/MVFG'), ('GIT_ASKPASS', '/snap/code/219/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:'), ('HOME', '/home/hj'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('TERM_PROGRAM_VERSION', '1.108.1'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/219/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/hj/snap/code/common/.cache/immodules/immodules.cache'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/219/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/219/usr/share/code/code'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2418'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=61f178dcbed6bea86e1f70da697a39ee'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hj'), ('_', '/home/hj/.local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'hj'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('HISTCONTROL', 'ignorespace'), ('MVCAM_SDK_PATH', '/opt/MVS'), ('PATH', '/home/hj/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/hj/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/home/hj/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/hj:@/tmp/.ICE-unix/2418,unix/hj:/tmp/.ICE-unix/2418'), ('GTK_EXE_PREFIX', '/snap/code/219/usr'), ('MVCAM_GENICAM_CLPROTOCOL', '/opt/MVS/lib/CLProtocol'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/f0404215_2f07_4fd0_b1c3_a5b55453d4dd'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/219/usr/lib/locale'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/hj/snap/code/219/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.4ASVJ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-6626cd5d1c.sock'), ('GNOME_TERMINAL_SERVICE', ':1.130'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/hj/snap/code/219/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/hj/handeye_tf_calib/build/handeye_tf_calib'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=61f178dcbed6bea86e1f70da697a39ee'), ('XDG_DATA_DIRS', '/home/hj/snap/code/219/.local/share:/home/hj/snap/code/219:/snap/code/219/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('MVCAM_COMMON_RUNENV', '/opt/MVS/lib'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.666895] (handeye_tf_calib) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target handeye_tf_node\n'}
+[0.689991] (handeye_tf_calib) StdoutLine: {'line': b'[ 50%] Building CXX object CMakeFiles/handeye_tf_node.dir/src/handeye_tf_node.cpp.o\n'}
+[0.700363] (-) TimerEvent: {}
+[0.800648] (-) TimerEvent: {}
+[0.900905] (-) TimerEvent: {}
+[1.001142] (-) TimerEvent: {}
+[1.101422] (-) TimerEvent: {}
+[1.201696] (-) TimerEvent: {}
+[1.301989] (-) TimerEvent: {}
+[1.402266] (-) TimerEvent: {}
+[1.502540] (-) TimerEvent: {}
+[1.602767] (-) TimerEvent: {}
+[1.703038] (-) TimerEvent: {}
+[1.803316] (-) TimerEvent: {}
+[1.903631] (-) TimerEvent: {}
+[2.003920] (-) TimerEvent: {}
+[2.104158] (-) TimerEvent: {}
+[2.204402] (-) TimerEvent: {}
+[2.304650] (-) TimerEvent: {}
+[2.404900] (-) TimerEvent: {}
+[2.505112] (-) TimerEvent: {}
+[2.605307] (-) TimerEvent: {}
+[2.705590] (-) TimerEvent: {}
+[2.805960] (-) TimerEvent: {}
+[2.906170] (-) TimerEvent: {}
+[3.006434] (-) TimerEvent: {}
+[3.106685] (-) TimerEvent: {}
+[3.206863] (-) TimerEvent: {}
+[3.307117] (-) TimerEvent: {}
+[3.407445] (-) TimerEvent: {}
+[3.507698] (-) TimerEvent: {}
+[3.607947] (-) TimerEvent: {}
+[3.708198] (-) TimerEvent: {}
+[3.808439] (-) TimerEvent: {}
+[3.908764] (-) TimerEvent: {}
+[4.009018] (-) TimerEvent: {}
+[4.109211] (-) TimerEvent: {}
+[4.209490] (-) TimerEvent: {}
+[4.309883] (-) TimerEvent: {}
+[4.410161] (-) TimerEvent: {}
+[4.510412] (-) TimerEvent: {}
+[4.610681] (-) TimerEvent: {}
+[4.710988] (-) TimerEvent: {}
+[4.811270] (-) TimerEvent: {}
+[4.911500] (-) TimerEvent: {}
+[5.011712] (-) TimerEvent: {}
+[5.111974] (-) TimerEvent: {}
+[5.176247] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp: In function \xe2\x80\x98void mouse_callback(int, int, int, int, void*)\xe2\x80\x99:\n'}
+[5.176462] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:65:22: error: invalid use of incomplete type \xe2\x80\x98class HandEyeTfNode\xe2\x80\x99\n'}
+[5.176541] (handeye_tf_calib) StderrLine: {'line': b'   65 |       g_node_instance->on_mouse_click(x, y);\n'}
+[5.176608] (handeye_tf_calib) StderrLine: {'line': b'      |                      ^~\n'}
+[5.176673] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:58:7: note: forward declaration of \xe2\x80\x98class HandEyeTfNode\xe2\x80\x99\n'}
+[5.176733] (handeye_tf_calib) StderrLine: {'line': b'   58 | class HandEyeTfNode;\n'}
+[5.176792] (handeye_tf_calib) StderrLine: {'line': b'      |       ^~~~~~~~~~~~~\n'}
+[5.176851] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:61:50: warning: unused parameter \xe2\x80\x98flags\xe2\x80\x99 [-Wunused-parameter]\n'}
+[5.176915] (handeye_tf_calib) StderrLine: {'line': b'   61 | void mouse_callback(int event, int x, int y, int flags, void* userdata)\n'}
+[5.177134] (handeye_tf_calib) StderrLine: {'line': b'      |                                              ~~~~^~~~~\n'}
+[5.177185] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:61:63: warning: unused parameter \xe2\x80\x98userdata\xe2\x80\x99 [-Wunused-parameter]\n'}
+[5.177239] (handeye_tf_calib) StderrLine: {'line': b'   61 | void mouse_callback(int event, int x, int y, int flags, void* userdata)\n'}
+[5.177288] (handeye_tf_calib) StderrLine: {'line': b'      |                                                         ~~~~~~^~~~~~~~\n'}
+[5.177339] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp: At global scope:\n'}
+[5.177388] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:552:2: error: expected \xe2\x80\x98}\xe2\x80\x99 at end of input\n'}
+[5.177446] (handeye_tf_calib) StderrLine: {'line': b'  552 | }\n'}
+[5.177495] (handeye_tf_calib) StderrLine: {'line': b'      |  ^\n'}
+[5.177550] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:71:1: note: to match this \xe2\x80\x98{\xe2\x80\x99\n'}
+[5.177608] (handeye_tf_calib) StderrLine: {'line': b'   71 | {\n'}
+[5.177650] (handeye_tf_calib) StderrLine: {'line': b'      | ^\n'}
+[5.177692] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp: In constructor \xe2\x80\x98HandEyeTfNode::HandEyeTfNode()\xe2\x80\x99:\n'}
+[5.177730] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:75:5: error: class \xe2\x80\x98HandEyeTfNode\xe2\x80\x99 does not have any field named \xe2\x80\x98tf_buffer_\xe2\x80\x99\n'}
+[5.177772] (handeye_tf_calib) StderrLine: {'line': b'   75 |     tf_buffer_(this->get_clock()),\n'}
+[5.177807] (handeye_tf_calib) StderrLine: {'line': b'      |     ^~~~~~~~~~\n'}
+[5.177841] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:76:5: error: class \xe2\x80\x98HandEyeTfNode\xe2\x80\x99 does not have any field named \xe2\x80\x98tf_listener_\xe2\x80\x99\n'}
+[5.177877] (handeye_tf_calib) StderrLine: {'line': b'   76 |     tf_listener_(tf_buffer_)\n'}
+[5.177916] (handeye_tf_calib) StderrLine: {'line': b'      |     ^~~~~~~~~~~~\n'}
+[5.184512] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:76:18: error: \xe2\x80\x98tf_buffer_\xe2\x80\x99 was not declared in this scope\n'}
+[5.184771] (handeye_tf_calib) StderrLine: {'line': b'   76 |     tf_listener_(tf_buffer_)\n'}
+[5.184850] (handeye_tf_calib) StderrLine: {'line': b'      |                  ^~~~~~~~~~\n'}
+[5.194730] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:81:5: error: \xe2\x80\x98image_topic_\xe2\x80\x99 was not declared in this scope\n'}
+[5.195095] (handeye_tf_calib) StderrLine: {'line': b'   81 |     image_topic_ = declare_parameter<std::string>("image_topic", "/image_raw");\n'}
+[5.195188] (handeye_tf_calib) StderrLine: {'line': b'      |     ^~~~~~~~~~~~\n'}
+[5.208606] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:82:5: error: \xe2\x80\x98camera_info_topic_\xe2\x80\x99 was not declared in this scope\n'}
+[5.208868] (handeye_tf_calib) StderrLine: {'line': b'   82 |     camera_info_topic_ = declare_parameter<std::string>("camera_info_topic", "/camera_info");\n'}
+[5.208967] (handeye_tf_calib) StderrLine: {'line': b'      |     ^~~~~~~~~~~~~~~~~~\n'}
+[5.212048] (-) TimerEvent: {}
+[5.219697] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:85:5: error: \xe2\x80\x98world_frame_\xe2\x80\x99 was not declared in this scope\n'}
+[5.219993] (handeye_tf_calib) StderrLine: {'line': b'   85 |     world_frame_ = declare_parameter<std::string>("world_frame", "world");\n'}
+[5.220107] (handeye_tf_calib) StderrLine: {'line': b'      |     ^~~~~~~~~~~~\n'}
+[5.230310] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:86:5: error: \xe2\x80\x98gimbal_frame_\xe2\x80\x99 was not declared in this scope\n'}
+[5.230637] (handeye_tf_calib) StderrLine: {'line': b'   86 |     gimbal_frame_ = declare_parameter<std::string>("gimbal_frame", "gimbal_link");\n'}
+[5.230764] (handeye_tf_calib) StderrLine: {'line': b'      |     ^~~~~~~~~~~~~\n'}
+[5.240532] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:87:5: error: \xe2\x80\x98camera_frame_\xe2\x80\x99 was not declared in this scope\n'}
+[5.240778] (handeye_tf_calib) StderrLine: {'line': b'   87 |     camera_frame_ = declare_parameter<std::string>("camera_frame", "camera_link");\n'}
+[5.240869] (handeye_tf_calib) StderrLine: {'line': b'      |     ^~~~~~~~~~~~~\n'}
+[5.250395] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:88:5: error: \xe2\x80\x98board_frame_\xe2\x80\x99 was not declared in this scope\n'}
+[5.250665] (handeye_tf_calib) StderrLine: {'line': b'   88 |     board_frame_  = declare_parameter<std::string>("board_frame",  "calibration_board");\n'}
+[5.250781] (handeye_tf_calib) StderrLine: {'line': b'      |     ^~~~~~~~~~~~\n'}
+[5.264082] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:91:5: error: \xe2\x80\x98target_type_\xe2\x80\x99 was not declared in this scope\n'}
+[5.264357] (handeye_tf_calib) StderrLine: {'line': b'   91 |     target_type_ = declare_parameter<std::string>("target_type", "chessboard"); // chessboard|circles\n'}
+[5.264456] (handeye_tf_calib) StderrLine: {'line': b'      |     ^~~~~~~~~~~~\n'}
+[5.279514] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:92:5: error: \xe2\x80\x98pattern_cols_\xe2\x80\x99 was not declared in this scope\n'}
+[5.279689] (handeye_tf_calib) StderrLine: {'line': b'   92 |     pattern_cols_ = declare_parameter<int>("pattern_cols", 9);\n'}
+[5.279770] (handeye_tf_calib) StderrLine: {'line': b'      |     ^~~~~~~~~~~~~\n'}
+[5.297765] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:93:5: error: \xe2\x80\x98pattern_rows_\xe2\x80\x99 was not declared in this scope\n'}
+[5.298180] (handeye_tf_calib) StderrLine: {'line': b'   93 |     pattern_rows_ = declare_parameter<int>("pattern_rows", 6);\n'}
+[5.298279] (handeye_tf_calib) StderrLine: {'line': b'      |     ^~~~~~~~~~~~~\n'}
+[5.312245] (-) TimerEvent: {}
+[5.317783] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:96:5: error: \xe2\x80\x98square_size_mm_\xe2\x80\x99 was not declared in this scope\n'}
+[5.318138] (handeye_tf_calib) StderrLine: {'line': b'   96 |     square_size_mm_ = declare_parameter<double>("square_size_mm", 25.0);\n'}
+[5.318250] (handeye_tf_calib) StderrLine: {'line': b'      |     ^~~~~~~~~~~~~~~\n'}
+[5.345109] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:97:5: error: \xe2\x80\x98center_distance_mm_\xe2\x80\x99 was not declared in this scope\n'}
+[5.345548] (handeye_tf_calib) StderrLine: {'line': b'   97 |     center_distance_mm_ = declare_parameter<double>("center_distance_mm", 20.0);\n'}
+[5.345760] (handeye_tf_calib) StderrLine: {'line': b'      |     ^~~~~~~~~~~~~~~~~~~\n'}
+[5.357632] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:100:5: error: \xe2\x80\x98show_debug_\xe2\x80\x99 was not declared in this scope\n'}
+[5.357905] (handeye_tf_calib) StderrLine: {'line': b'  100 |     show_debug_ = declare_parameter<bool>("show_debug", true);\n'}
+[5.358013] (handeye_tf_calib) StderrLine: {'line': b'      |     ^~~~~~~~~~~\n'}
+[5.371598] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:101:5: error: \xe2\x80\x98min_samples_\xe2\x80\x99 was not declared in this scope\n'}
+[5.371829] (handeye_tf_calib) StderrLine: {'line': b'  101 |     min_samples_ = declare_parameter<int>("min_samples", 20);\n'}
+[5.371944] (handeye_tf_calib) StderrLine: {'line': b'      |     ^~~~~~~~~~~~\n'}
+[5.387130] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:102:5: error: \xe2\x80\x98tf_timeout_ms_\xe2\x80\x99 was not declared in this scope\n'}
+[5.387554] (handeye_tf_calib) StderrLine: {'line': b'  102 |     tf_timeout_ms_ = declare_parameter<int>("tf_timeout_ms", 50);\n'}
+[5.387772] (handeye_tf_calib) StderrLine: {'line': b'      |     ^~~~~~~~~~~~~~\n'}
+[5.408243] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:103:5: error: \xe2\x80\x98auto_save_enabled_\xe2\x80\x99 was not declared in this scope\n'}
+[5.408830] (handeye_tf_calib) StderrLine: {'line': b'  103 |     auto_save_enabled_ = declare_parameter<bool>("auto_save_enabled", false);\n'}
+[5.409145] (handeye_tf_calib) StderrLine: {'line': b'      |     ^~~~~~~~~~~~~~~~~~\n'}
+[5.412424] (-) TimerEvent: {}
+[5.429156] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:106:5: error: \xe2\x80\x98output_yaml_\xe2\x80\x99 was not declared in this scope\n'}
+[5.429635] (handeye_tf_calib) StderrLine: {'line': b'  106 |     output_yaml_ = declare_parameter<std::string>("output_yaml", "/tmp/handeye_result.yaml");\n'}
+[5.429762] (handeye_tf_calib) StderrLine: {'line': b'      |     ^~~~~~~~~~~~\n'}
+[5.438180] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:109:5: error: \xe2\x80\x98img_sub_\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98_mm_sub_ss\xe2\x80\x99?\n'}
+[5.438418] (handeye_tf_calib) StderrLine: {'line': b'  109 |     img_sub_.subscribe(this, image_topic_, rmw_qos_profile_sensor_data);\n'}
+[5.438514] (handeye_tf_calib) StderrLine: {'line': b'      |     ^~~~~~~~\n'}
+[5.438602] (handeye_tf_calib) StderrLine: {'line': b'      |     _mm_sub_ss\n'}
+[5.450179] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:110:5: error: \xe2\x80\x98info_sub_\xe2\x80\x99 was not declared in this scope\n'}
+[5.450687] (handeye_tf_calib) StderrLine: {'line': b'  110 |     info_sub_.subscribe(this, camera_info_topic_, rmw_qos_profile_sensor_data);\n'}
+[5.450854] (handeye_tf_calib) StderrLine: {'line': b'      |     ^~~~~~~~~\n'}
+[5.458893] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:114:5: error: \xe2\x80\x98sync_\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98sync\xe2\x80\x99?\n'}
+[5.459120] (handeye_tf_calib) StderrLine: {'line': b'  114 |     sync_ = std::make_shared<message_filters::Synchronizer<SyncPolicy>>(\n'}
+[5.459165] (handeye_tf_calib) StderrLine: {'line': b'      |     ^~~~~\n'}
+[5.459196] (handeye_tf_calib) StderrLine: {'line': b'      |     sync\n'}
+[5.512539] (-) TimerEvent: {}
+[5.519469] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:120:5: error: \xe2\x80\x98gui_thread_\xe2\x80\x99 was not declared in this scope\n'}
+[5.519921] (handeye_tf_calib) StderrLine: {'line': b'  120 |     gui_thread_ = std::thread(&HandEyeTfNode::gui_loop, this);\n'}
+[5.520046] (handeye_tf_calib) StderrLine: {'line': b'      |     ^~~~~~~~~~~\n'}
+[5.520143] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:120:47: error: \xe2\x80\x98gui_loop\xe2\x80\x99 is not a member of \xe2\x80\x98HandEyeTfNode\xe2\x80\x99\n'}
+[5.520304] (handeye_tf_calib) StderrLine: {'line': b'  120 |     gui_thread_ = std::thread(&HandEyeTfNode::gui_loop, this);\n'}
+[5.520393] (handeye_tf_calib) StderrLine: {'line': b'      |                                               ^~~~~~~~\n'}
+[5.531431] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp: In destructor \xe2\x80\x98virtual HandEyeTfNode::~HandEyeTfNode()\xe2\x80\x99:\n'}
+[5.531733] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:130:5: error: \xe2\x80\x98should_exit_\xe2\x80\x99 was not declared in this scope\n'}
+[5.531820] (handeye_tf_calib) StderrLine: {'line': b'  130 |     should_exit_ = true;\n'}
+[5.531901] (handeye_tf_calib) StderrLine: {'line': b'      |     ^~~~~~~~~~~~\n'}
+[5.541192] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:131:9: error: \xe2\x80\x98gui_thread_\xe2\x80\x99 was not declared in this scope\n'}
+[5.541404] (handeye_tf_calib) StderrLine: {'line': b'  131 |     if (gui_thread_.joinable()) {\n'}
+[5.541482] (handeye_tf_calib) StderrLine: {'line': b'      |         ^~~~~~~~~~~\n'}
+[5.551497] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp: In member function \xe2\x80\x98void HandEyeTfNode::callback(const ConstSharedPtr&, const ConstSharedPtr&)\xe2\x80\x99:\n'}
+[5.551683] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:147:9: error: \xe2\x80\x98calibrated_\xe2\x80\x99 was not declared in this scope\n'}
+[5.551767] (handeye_tf_calib) StderrLine: {'line': b'  147 |     if (calibrated_) return;\n'}
+[5.551845] (handeye_tf_calib) StderrLine: {'line': b'      |         ^~~~~~~~~~~\n'}
+[5.565735] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:159:40: error: \xe2\x80\x98display_mutex_\xe2\x80\x99 was not declared in this scope\n'}
+[5.566015] (handeye_tf_calib) StderrLine: {'line': b'  159 |       std::lock_guard<std::mutex> lock(display_mutex_);\n'}
+[5.566112] (handeye_tf_calib) StderrLine: {'line': b'      |                                        ^~~~~~~~~~~~~~\n'}
+[5.576673] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:160:7: error: \xe2\x80\x98current_img_\xe2\x80\x99 was not declared in this scope\n'}
+[5.576865] (handeye_tf_calib) StderrLine: {'line': b'  160 |       current_img_ = img.clone();\n'}
+[5.576951] (handeye_tf_calib) StderrLine: {'line': b'      |       ^~~~~~~~~~~~\n'}
+[5.588828] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:161:7: error: \xe2\x80\x98current_img_msg_\xe2\x80\x99 was not declared in this scope\n'}
+[5.589043] (handeye_tf_calib) StderrLine: {'line': b'  161 |       current_img_msg_ = img_msg;\n'}
+[5.589142] (handeye_tf_calib) StderrLine: {'line': b'      |       ^~~~~~~~~~~~~~~~\n'}
+[5.600677] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:162:7: error: \xe2\x80\x98current_info_msg_\xe2\x80\x99 was not declared in this scope\n'}
+[5.600860] (handeye_tf_calib) StderrLine: {'line': b'  162 |       current_info_msg_ = info_msg;\n'}
+[5.600944] (handeye_tf_calib) StderrLine: {'line': b'      |       ^~~~~~~~~~~~~~~~~\n'}
+[5.612669] (-) TimerEvent: {}
+[5.614385] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:166:10: error: \xe2\x80\x98detection_in_progress_\xe2\x80\x99 was not declared in this scope\n'}
+[5.614567] (handeye_tf_calib) StderrLine: {'line': b'  166 |     if (!detection_in_progress_.exchange(true, std::memory_order_acq_rel)) {\n'}
+[5.614657] (handeye_tf_calib) StderrLine: {'line': b'      |          ^~~~~~~~~~~~~~~~~~~~~~\n'}
+[5.623599] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp: In member function \xe2\x80\x98void HandEyeTfNode::process_frame(const cv::Mat&, const ConstSharedPtr&)\xe2\x80\x99:\n'}
+[5.623856] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:175:9: error: \xe2\x80\x98calibrated_\xe2\x80\x99 was not declared in this scope\n'}
+[5.623947] (handeye_tf_calib) StderrLine: {'line': b'  175 |     if (calibrated_) return;\n'}
+[5.624029] (handeye_tf_calib) StderrLine: {'line': b'      |         ^~~~~~~~~~~\n'}
+[5.632930] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:188:33: error: \xe2\x80\x98pattern_cols_\xe2\x80\x99 was not declared in this scope\n'}
+[5.633202] (handeye_tf_calib) StderrLine: {'line': b'  188 |     const cv::Size pattern_size(pattern_cols_, pattern_rows_);\n'}
+[5.633282] (handeye_tf_calib) StderrLine: {'line': b'      |                                 ^~~~~~~~~~~~~\n'}
+[5.642044] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:188:48: error: \xe2\x80\x98pattern_rows_\xe2\x80\x99 was not declared in this scope\n'}
+[5.642317] (handeye_tf_calib) StderrLine: {'line': b'  188 |     const cv::Size pattern_size(pattern_cols_, pattern_rows_);\n'}
+[5.642412] (handeye_tf_calib) StderrLine: {'line': b'      |                                                ^~~~~~~~~~~~~\n'}
+[5.655813] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:202:9: error: \xe2\x80\x98target_type_\xe2\x80\x99 was not declared in this scope\n'}
+[5.656016] (handeye_tf_calib) StderrLine: {'line': b'  202 |     if (target_type_ == "chessboard") {\n'}
+[5.656105] (handeye_tf_calib) StderrLine: {'line': b'      |         ^~~~~~~~~~~~\n'}
+[5.671851] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:230:40: error: \xe2\x80\x98display_mutex_\xe2\x80\x99 was not declared in this scope\n'}
+[5.672308] (handeye_tf_calib) StderrLine: {'line': b'  230 |       std::lock_guard<std::mutex> lock(display_mutex_);\n'}
+[5.672619] (handeye_tf_calib) StderrLine: {'line': b'      |                                        ^~~~~~~~~~~~~~\n'}
+[5.687464] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:231:7: error: \xe2\x80\x98last_detection_ok_\xe2\x80\x99 was not declared in this scope\n'}
+[5.687809] (handeye_tf_calib) StderrLine: {'line': b'  231 |       last_detection_ok_ = ok;\n'}
+[5.687932] (handeye_tf_calib) StderrLine: {'line': b'      |       ^~~~~~~~~~~~~~~~~~\n'}
+[5.700474] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:232:7: error: \xe2\x80\x98last_pts2d_\xe2\x80\x99 was not declared in this scope\n'}
+[5.700698] (handeye_tf_calib) StderrLine: {'line': b'  232 |       last_pts2d_ = pts2d;\n'}
+[5.700788] (handeye_tf_calib) StderrLine: {'line': b'      |       ^~~~~~~~~~~\n'}
+[5.712785] (-) TimerEvent: {}
+[5.719396] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:236:7: error: \xe2\x80\x98detection_in_progress_\xe2\x80\x99 was not declared in this scope\n'}
+[5.719543] (handeye_tf_calib) StderrLine: {'line': b'  236 |       detection_in_progress_.store(false, std::memory_order_rel);\n'}
+[5.719581] (handeye_tf_calib) StderrLine: {'line': b'      |       ^~~~~~~~~~~~~~~~~~~~~~\n'}
+[5.720449] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:236:48: error: \xe2\x80\x98memory_order_rel\xe2\x80\x99 is not a member of \xe2\x80\x98std\xe2\x80\x99; did you mean \xe2\x80\x98memory_order_release\xe2\x80\x99?\n'}
+[5.720516] (handeye_tf_calib) StderrLine: {'line': b'  236 |       detection_in_progress_.store(false, std::memory_order_rel);\n'}
+[5.720555] (handeye_tf_calib) StderrLine: {'line': b'      |                                                ^~~~~~~~~~~~~~~~\n'}
+[5.720583] (handeye_tf_calib) StderrLine: {'line': b'      |                                                memory_order_release\n'}
+[5.727492] (handeye_tf_calib) StderrLine: {'line': b'In file included from /opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24,\n'}
+[5.727656] (handeye_tf_calib) StderrLine: {'line': b'                 from /opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40,\n'}
+[5.727711] (handeye_tf_calib) StderrLine: {'line': b'                 from /opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24,\n'}
+[5.727762] (handeye_tf_calib) StderrLine: {'line': b'                 from /opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20,\n'}
+[5.727810] (handeye_tf_calib) StderrLine: {'line': b'                 from /opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25,\n'}
+[5.727857] (handeye_tf_calib) StderrLine: {'line': b'                 from /opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18,\n'}
+[5.727902] (handeye_tf_calib) StderrLine: {'line': b'                 from /opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20,\n'}
+[5.727956] (handeye_tf_calib) StderrLine: {'line': b'                 from /opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37,\n'}
+[5.728004] (handeye_tf_calib) StderrLine: {'line': b'                 from /opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25,\n'}
+[5.728049] (handeye_tf_calib) StderrLine: {'line': b'                 from /opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21,\n'}
+[5.728093] (handeye_tf_calib) StderrLine: {'line': b'                 from /opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155,\n'}
+[5.728136] (handeye_tf_calib) StderrLine: {'line': b'                 from /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:1:\n'}
+[5.728181] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:241:17: error: \xe2\x80\x98rvecs_\xe2\x80\x99 was not declared in this scope\n'}
+[5.728226] (handeye_tf_calib) StderrLine: {'line': b'  241 |                 rvecs_.size(), min_samples_);\n'}
+[5.728271] (handeye_tf_calib) StderrLine: {'line': b'      |                 ^~~~~~\n'}
+[5.737069] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:241:32: error: \xe2\x80\x98min_samples_\xe2\x80\x99 was not declared in this scope\n'}
+[5.737415] (handeye_tf_calib) StderrLine: {'line': b'  241 |                 rvecs_.size(), min_samples_);\n'}
+[5.737533] (handeye_tf_calib) StderrLine: {'line': b'      |                                ^~~~~~~~~~~~\n'}
+[5.761527] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:243:5: error: \xe2\x80\x98detection_in_progress_\xe2\x80\x99 was not declared in this scope\n'}
+[5.761768] (handeye_tf_calib) StderrLine: {'line': b'  243 |     detection_in_progress_.store(false, std::memory_order_rel);\n'}
+[5.761849] (handeye_tf_calib) StderrLine: {'line': b'      |     ^~~~~~~~~~~~~~~~~~~~~~\n'}
+[5.762971] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:243:46: error: \xe2\x80\x98memory_order_rel\xe2\x80\x99 is not a member of \xe2\x80\x98std\xe2\x80\x99; did you mean \xe2\x80\x98memory_order_release\xe2\x80\x99?\n'}
+[5.763268] (handeye_tf_calib) StderrLine: {'line': b'  243 |     detection_in_progress_.store(false, std::memory_order_rel);\n'}
+[5.763373] (handeye_tf_calib) StderrLine: {'line': b'      |                                              ^~~~~~~~~~~~~~~~\n'}
+[5.763463] (handeye_tf_calib) StderrLine: {'line': b'      |                                              memory_order_release\n'}
+[5.781955] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp: In member function \xe2\x80\x98void HandEyeTfNode::do_calibrate_and_save()\xe2\x80\x99:\n'}
+[5.782210] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:248:38: error: \xe2\x80\x98samples_mutex_\xe2\x80\x99 was not declared in this scope\n'}
+[5.782303] (handeye_tf_calib) StderrLine: {'line': b'  248 |     std::lock_guard<std::mutex> lock(samples_mutex_);\n'}
+[5.782388] (handeye_tf_calib) StderrLine: {'line': b'      |                                      ^~~~~~~~~~~~~~\n'}
+[5.790608] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:255:9: error: \xe2\x80\x98rvecs_\xe2\x80\x99 was not declared in this scope\n'}
+[5.790817] (handeye_tf_calib) StderrLine: {'line': b'  255 |         rvecs_, tvecs_,\n'}
+[5.790903] (handeye_tf_calib) StderrLine: {'line': b'      |         ^~~~~~\n'}
+[5.798033] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:255:17: error: \xe2\x80\x98tvecs_\xe2\x80\x99 was not declared in this scope\n'}
+[5.798281] (handeye_tf_calib) StderrLine: {'line': b'  255 |         rvecs_, tvecs_,\n'}
+[5.798368] (handeye_tf_calib) StderrLine: {'line': b'      |                 ^~~~~~\n'}
+[5.812903] (-) TimerEvent: {}
+[5.819048] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:256:9: error: \xe2\x80\x98R_world2gimbal_list_\xe2\x80\x99 was not declared in this scope\n'}
+[5.819263] (handeye_tf_calib) StderrLine: {'line': b'  256 |         R_world2gimbal_list_, t_world2gimbal_list_,\n'}
+[5.819330] (handeye_tf_calib) StderrLine: {'line': b'      |         ^~~~~~~~~~~~~~~~~~~~\n'}
+[5.834829] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:256:31: error: \xe2\x80\x98t_world2gimbal_list_\xe2\x80\x99 was not declared in this scope\n'}
+[5.835160] (handeye_tf_calib) StderrLine: {'line': b'  256 |         R_world2gimbal_list_, t_world2gimbal_list_,\n'}
+[5.835277] (handeye_tf_calib) StderrLine: {'line': b'      |                               ^~~~~~~~~~~~~~~~~~~~\n'}
+[5.851301] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:287:51: error: \xe2\x80\x98world_frame_\xe2\x80\x99 was not declared in this scope\n'}
+[5.851658] (handeye_tf_calib) StderrLine: {'line': b'  287 |     out << YAML::Key << "world" << YAML::Value << world_frame_;\n'}
+[5.851776] (handeye_tf_calib) StderrLine: {'line': b'      |                                                   ^~~~~~~~~~~~\n'}
+[5.862846] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:288:52: error: \xe2\x80\x98gimbal_frame_\xe2\x80\x99 was not declared in this scope\n'}
+[5.863154] (handeye_tf_calib) StderrLine: {'line': b'  288 |     out << YAML::Key << "gimbal" << YAML::Value << gimbal_frame_;\n'}
+[5.863245] (handeye_tf_calib) StderrLine: {'line': b'      |                                                    ^~~~~~~~~~~~~\n'}
+[5.872420] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:289:52: error: \xe2\x80\x98camera_frame_\xe2\x80\x99 was not declared in this scope\n'}
+[5.872617] (handeye_tf_calib) StderrLine: {'line': b'  289 |     out << YAML::Key << "camera" << YAML::Value << camera_frame_;\n'}
+[5.872700] (handeye_tf_calib) StderrLine: {'line': b'      |                                                    ^~~~~~~~~~~~~\n'}
+[5.881617] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:290:51: error: \xe2\x80\x98board_frame_\xe2\x80\x99 was not declared in this scope\n'}
+[5.881874] (handeye_tf_calib) StderrLine: {'line': b'  290 |     out << YAML::Key << "board" << YAML::Value << board_frame_;\n'}
+[5.881934] (handeye_tf_calib) StderrLine: {'line': b'      |                                                   ^~~~~~~~~~~~\n'}
+[5.892546] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:294:50: error: \xe2\x80\x98target_type_\xe2\x80\x99 was not declared in this scope\n'}
+[5.892796] (handeye_tf_calib) StderrLine: {'line': b'  294 |     out << YAML::Key << "type" << YAML::Value << target_type_;\n'}
+[5.892897] (handeye_tf_calib) StderrLine: {'line': b'      |                                                  ^~~~~~~~~~~~\n'}
+[5.913013] (-) TimerEvent: {}
+[5.913928] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:295:58: error: \xe2\x80\x98pattern_cols_\xe2\x80\x99 was not declared in this scope\n'}
+[5.914126] (handeye_tf_calib) StderrLine: {'line': b'  295 |     out << YAML::Key << "pattern_cols" << YAML::Value << pattern_cols_;\n'}
+[5.914220] (handeye_tf_calib) StderrLine: {'line': b'      |                                                          ^~~~~~~~~~~~~\n'}
+[5.926362] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:296:58: error: \xe2\x80\x98pattern_rows_\xe2\x80\x99 was not declared in this scope\n'}
+[5.926573] (handeye_tf_calib) StderrLine: {'line': b'  296 |     out << YAML::Key << "pattern_rows" << YAML::Value << pattern_rows_;\n'}
+[5.926653] (handeye_tf_calib) StderrLine: {'line': b'      |                                                          ^~~~~~~~~~~~~\n'}
+[5.939975] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:298:62: error: \xe2\x80\x98square_size_mm_\xe2\x80\x99 was not declared in this scope\n'}
+[5.940186] (handeye_tf_calib) StderrLine: {'line': b'  298 |       out << YAML::Key << "square_size_mm" << YAML::Value << square_size_mm_;\n'}
+[5.940297] (handeye_tf_calib) StderrLine: {'line': b'      |                                                              ^~~~~~~~~~~~~~~\n'}
+[5.954843] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:300:66: error: \xe2\x80\x98center_distance_mm_\xe2\x80\x99 was not declared in this scope\n'}
+[5.955055] (handeye_tf_calib) StderrLine: {'line': b'  300 |       out << YAML::Key << "center_distance_mm" << YAML::Value << center_distance_mm_;\n'}
+[5.955115] (handeye_tf_calib) StderrLine: {'line': b'      |                                                                  ^~~~~~~~~~~~~~~~~~~\n'}
+[5.965763] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:311:63: error: \xe2\x80\x98rvecs_\xe2\x80\x99 was not declared in this scope\n'}
+[5.966028] (handeye_tf_calib) StderrLine: {'line': b'  311 |     out << YAML::Key << "samples_used" << YAML::Value << (int)rvecs_.size();\n'}
+[5.966070] (handeye_tf_calib) StderrLine: {'line': b'      |                                                               ^~~~~~\n'}
+[5.977502] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:316:21: error: \xe2\x80\x98output_yaml_\xe2\x80\x99 was not declared in this scope\n'}
+[5.977648] (handeye_tf_calib) StderrLine: {'line': b'  316 |     std::ofstream f(output_yaml_);\n'}
+[5.977686] (handeye_tf_calib) StderrLine: {'line': b'      |                     ^~~~~~~~~~~~\n'}
+[5.988447] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:320:5: error: \xe2\x80\x98calibrated_\xe2\x80\x99 was not declared in this scope\n'}
+[5.988759] (handeye_tf_calib) StderrLine: {'line': b'  320 |     calibrated_ = true;\n'}
+[5.988811] (handeye_tf_calib) StderrLine: {'line': b'      |     ^~~~~~~~~~~\n'}
+[5.989254] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:324:27: warning: empty parentheses were disambiguated as a function declaration [-Wvexing-parse]\n'}
+[5.989451] (handeye_tf_calib) StderrLine: {'line': b'  324 |   bool save_current_sample()\n'}
+[5.989567] (handeye_tf_calib) StderrLine: {'line': b'      |                           ^~\n'}
+[5.989778] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:324:27: note: remove parentheses to default-initialize a variable\n'}
+[5.989894] (handeye_tf_calib) StderrLine: {'line': b'  324 |   bool save_current_sample()\n'}
+[5.990409] (handeye_tf_calib) StderrLine: {'line': b'      |                           ^~\n'}
+[5.990500] (handeye_tf_calib) StderrLine: {'line': b'      |                           --\n'}
+[5.990580] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:324:27: note: or replace parentheses with braces to value-initialize a variable\n'}
+[5.990661] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:325:3: error: a function-definition is not allowed here before \xe2\x80\x98{\xe2\x80\x99 token\n'}
+[5.990741] (handeye_tf_calib) StderrLine: {'line': b'  325 |   {\n'}
+[5.990819] (handeye_tf_calib) StderrLine: {'line': b'      |   ^\n'}
+[5.990897] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:421:3: error: a function-definition is not allowed here before \xe2\x80\x98{\xe2\x80\x99 token\n'}
+[5.990989] (handeye_tf_calib) StderrLine: {'line': b'  421 |   {\n'}
+[5.991067] (handeye_tf_calib) StderrLine: {'line': b'      |   ^\n'}
+[5.991143] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:501:1: error: expected primary-expression before \xe2\x80\x98private\xe2\x80\x99\n'}
+[5.991220] (handeye_tf_calib) StderrLine: {'line': b'  501 | private:\n'}
+[5.991296] (handeye_tf_calib) StderrLine: {'line': b'      | ^~~~~~~\n'}
+[5.991380] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:516:19: error: no matching function for call to \xe2\x80\x98tf2_ros::Buffer::Buffer()\xe2\x80\x99\n'}
+[5.991461] (handeye_tf_calib) StderrLine: {'line': b'  516 |   tf2_ros::Buffer tf_buffer_;\n'}
+[5.991543] (handeye_tf_calib) StderrLine: {'line': b'      |                   ^~~~~~~~~~\n'}
+[5.991627] (handeye_tf_calib) StderrLine: {'line': b'In file included from /opt/ros/humble/include/tf2_ros/tf2_ros/buffer.h:35,\n'}
+[5.991716] (handeye_tf_calib) StderrLine: {'line': b'                 from /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:13:\n'}
+[5.991803] (handeye_tf_calib) StderrLine: {'line': b'/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.hpp:73:18: note: candidate: \xe2\x80\x98tf2_ros::Buffer::Buffer(rclcpp::Clock::SharedPtr, tf2::Duration, rclcpp::Node::SharedPtr)\xe2\x80\x99\n'}
+[5.991894] (handeye_tf_calib) StderrLine: {'line': b'   73 |   TF2_ROS_PUBLIC Buffer(\n'}
+[5.992005] (handeye_tf_calib) StderrLine: {'line': b'      |                  ^~~~~~\n'}
+[5.992096] (handeye_tf_calib) StderrLine: {'line': b'/opt/ros/humble/include/tf2_ros/tf2_ros/buffer.hpp:73:18: note:   candidate expects 3 arguments, 0 provided\n'}
+[5.992221] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:517:30: error: no matching function for call to \xe2\x80\x98tf2_ros::TransformListener::TransformListener()\xe2\x80\x99\n'}
+[5.992309] (handeye_tf_calib) StderrLine: {'line': b'  517 |   tf2_ros::TransformListener tf_listener_;\n'}
+[5.992386] (handeye_tf_calib) StderrLine: {'line': b'      |                              ^~~~~~~~~~~~\n'}
+[5.992464] (handeye_tf_calib) StderrLine: {'line': b'In file included from /opt/ros/humble/include/tf2_ros/tf2_ros/transform_listener.h:35,\n'}
+[5.992545] (handeye_tf_calib) StderrLine: {'line': b'                 from /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:14:\n'}
+[5.992637] (handeye_tf_calib) StderrLine: {'line': b'/opt/ros/humble/include/tf2_ros/tf2_ros/transform_listener.hpp:90:3: note: candidate: \xe2\x80\x98template<class NodeT, class AllocatorT> tf2_ros::TransformListener::TransformListener(tf2::BufferCore&, NodeT&&, bool, const rclcpp::QoS&, const rclcpp::QoS&, const rclcpp::SubscriptionOptionsWithAllocator<AllocatorT>&, const rclcpp::SubscriptionOptionsWithAllocator<AllocatorT>&)\xe2\x80\x99\n'}
+[5.992727] (handeye_tf_calib) StderrLine: {'line': b'   90 |   TransformListener(\n'}
+[5.992804] (handeye_tf_calib) StderrLine: {'line': b'      |   ^~~~~~~~~~~~~~~~~\n'}
+[5.992892] (handeye_tf_calib) StderrLine: {'line': b'/opt/ros/humble/include/tf2_ros/tf2_ros/transform_listener.hpp:90:3: note:   template argument deduction/substitution failed:\n'}
+[5.992988] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:517:30: note:   candidate expects 7 arguments, 0 provided\n'}
+[5.993068] (handeye_tf_calib) StderrLine: {'line': b'  517 |   tf2_ros::TransformListener tf_listener_;\n'}
+[5.993144] (handeye_tf_calib) StderrLine: {'line': b'      |                              ^~~~~~~~~~~~\n'}
+[5.993219] (handeye_tf_calib) StderrLine: {'line': b'In file included from /opt/ros/humble/include/tf2_ros/tf2_ros/transform_listener.h:35,\n'}
+[5.993295] (handeye_tf_calib) StderrLine: {'line': b'                 from /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:14:\n'}
+[5.993371] (handeye_tf_calib) StderrLine: {'line': b'/opt/ros/humble/include/tf2_ros/tf2_ros/transform_listener.hpp:87:12: note: candidate: \xe2\x80\x98tf2_ros::TransformListener::TransformListener(tf2::BufferCore&, bool)\xe2\x80\x99\n'}
+[5.993449] (handeye_tf_calib) StderrLine: {'line': b'   87 |   explicit TransformListener(tf2::BufferCore & buffer, bool spin_thread = true);\n'}
+[5.993534] (handeye_tf_calib) StderrLine: {'line': b'      |            ^~~~~~~~~~~~~~~~~\n'}
+[5.993611] (handeye_tf_calib) StderrLine: {'line': b'/opt/ros/humble/include/tf2_ros/tf2_ros/transform_listener.hpp:87:12: note:   candidate expects 2 arguments, 0 provided\n'}
+[6.013120] (-) TimerEvent: {}
+[6.113340] (-) TimerEvent: {}
+[6.181556] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:506:7: warning: unused variable \xe2\x80\x98pattern_cols_\xe2\x80\x99 [-Wunused-variable]\n'}
+[6.181813] (handeye_tf_calib) StderrLine: {'line': b'  506 |   int pattern_cols_{9}, pattern_rows_{6};\n'}
+[6.181932] (handeye_tf_calib) StderrLine: {'line': b'      |       ^~~~~~~~~~~~~\n'}
+[6.182036] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:506:25: warning: unused variable \xe2\x80\x98pattern_rows_\xe2\x80\x99 [-Wunused-variable]\n'}
+[6.182127] (handeye_tf_calib) StderrLine: {'line': b'  506 |   int pattern_cols_{9}, pattern_rows_{6};\n'}
+[6.182215] (handeye_tf_calib) StderrLine: {'line': b'      |                         ^~~~~~~~~~~~~\n'}
+[6.182301] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:507:10: warning: unused variable \xe2\x80\x98square_size_mm_\xe2\x80\x99 [-Wunused-variable]\n'}
+[6.182387] (handeye_tf_calib) StderrLine: {'line': b'  507 |   double square_size_mm_{25.0};\n'}
+[6.182470] (handeye_tf_calib) StderrLine: {'line': b'      |          ^~~~~~~~~~~~~~~\n'}
+[6.182586] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:508:10: warning: unused variable \xe2\x80\x98center_distance_mm_\xe2\x80\x99 [-Wunused-variable]\n'}
+[6.182671] (handeye_tf_calib) StderrLine: {'line': b'  508 |   double center_distance_mm_{20.0};\n'}
+[6.182753] (handeye_tf_calib) StderrLine: {'line': b'      |          ^~~~~~~~~~~~~~~~~~~\n'}
+[6.182836] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:509:8: warning: unused variable \xe2\x80\x98show_debug_\xe2\x80\x99 [-Wunused-variable]\n'}
+[6.182933] (handeye_tf_calib) StderrLine: {'line': b'  509 |   bool show_debug_{true};\n'}
+[6.183109] (handeye_tf_calib) StderrLine: {'line': b'      |        ^~~~~~~~~~~\n'}
+[6.183268] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:510:7: warning: unused variable \xe2\x80\x98min_samples_\xe2\x80\x99 [-Wunused-variable]\n'}
+[6.183426] (handeye_tf_calib) StderrLine: {'line': b'  510 |   int min_samples_{20};\n'}
+[6.183607] (handeye_tf_calib) StderrLine: {'line': b'      |       ^~~~~~~~~~~~\n'}
+[6.183794] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:511:7: warning: unused variable \xe2\x80\x98tf_timeout_ms_\xe2\x80\x99 [-Wunused-variable]\n'}
+[6.184014] (handeye_tf_calib) StderrLine: {'line': b'  511 |   int tf_timeout_ms_{50};\n'}
+[6.184246] (handeye_tf_calib) StderrLine: {'line': b'      |       ^~~~~~~~~~~~~~\n'}
+[6.184441] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:512:8: warning: unused variable \xe2\x80\x98auto_save_enabled_\xe2\x80\x99 [-Wunused-variable]\n'}
+[6.184644] (handeye_tf_calib) StderrLine: {'line': b'  512 |   bool auto_save_enabled_{false};\n'}
+[6.184855] (handeye_tf_calib) StderrLine: {'line': b'      |        ^~~~~~~~~~~~~~~~~~\n'}
+[6.185064] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:529:8: warning: unused variable \xe2\x80\x98calibrated_\xe2\x80\x99 [-Wunused-variable]\n'}
+[6.185245] (handeye_tf_calib) StderrLine: {'line': b'  529 |   bool calibrated_{false};\n'}
+[6.185406] (handeye_tf_calib) StderrLine: {'line': b'      |        ^~~~~~~~~~~\n'}
+[6.185553] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:542:8: warning: unused variable \xe2\x80\x98last_detection_ok_\xe2\x80\x99 [-Wunused-variable]\n'}
+[6.185697] (handeye_tf_calib) StderrLine: {'line': b'  542 |   bool last_detection_ok_{false};\n'}
+[6.185842] (handeye_tf_calib) StderrLine: {'line': b'      |        ^~~~~~~~~~~~~~~~~~\n'}
+[6.188250] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp: At global scope:\n'}
+[6.188566] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:552:2: error: expected unqualified-id at end of input\n'}
+[6.188731] (handeye_tf_calib) StderrLine: {'line': b'  552 | }\n'}
+[6.188886] (handeye_tf_calib) StderrLine: {'line': b'      |  ^\n'}
+[6.213485] (-) TimerEvent: {}
+[6.313764] (-) TimerEvent: {}
+[6.414010] (-) TimerEvent: {}
+[6.514309] (-) TimerEvent: {}
+[6.614503] (-) TimerEvent: {}
+[6.714711] (-) TimerEvent: {}
+[6.814905] (-) TimerEvent: {}
+[6.915174] (-) TimerEvent: {}
+[7.015418] (-) TimerEvent: {}
+[7.115715] (-) TimerEvent: {}
+[7.215985] (-) TimerEvent: {}
+[7.316190] (-) TimerEvent: {}
+[7.416434] (-) TimerEvent: {}
+[7.516706] (-) TimerEvent: {}
+[7.616939] (-) TimerEvent: {}
+[7.717162] (-) TimerEvent: {}
+[7.817469] (-) TimerEvent: {}
+[7.917833] (-) TimerEvent: {}
+[8.018173] (-) TimerEvent: {}
+[8.118399] (-) TimerEvent: {}
+[8.218659] (-) TimerEvent: {}
+[8.318993] (-) TimerEvent: {}
+[8.419293] (-) TimerEvent: {}
+[8.519508] (-) TimerEvent: {}
+[8.619782] (-) TimerEvent: {}
+[8.720021] (-) TimerEvent: {}
+[8.820233] (-) TimerEvent: {}
+[8.920494] (-) TimerEvent: {}
+[9.020784] (-) TimerEvent: {}
+[9.120989] (-) TimerEvent: {}
+[9.221192] (-) TimerEvent: {}
+[9.321401] (-) TimerEvent: {}
+[9.421732] (-) TimerEvent: {}
+[9.522001] (-) TimerEvent: {}
+[9.622226] (-) TimerEvent: {}
+[9.722578] (-) TimerEvent: {}
+[9.778783] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:44:33: warning: \xe2\x80\x98std::vector<cv::Point3_<float> > make_object_points_circles_m(int, int, double)\xe2\x80\x99 defined but not used [-Wunused-function]\n'}
+[9.779044] (handeye_tf_calib) StderrLine: {'line': b'   44 | static std::vector<cv::Point3f> make_object_points_circles_m(\n'}
+[9.779149] (handeye_tf_calib) StderrLine: {'line': b'      |                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~\n'}
+[9.779238] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:31:33: warning: \xe2\x80\x98std::vector<cv::Point3_<float> > make_object_points_chessboard_m(int, int, double)\xe2\x80\x99 defined but not used [-Wunused-function]\n'}
+[9.779327] (handeye_tf_calib) StderrLine: {'line': b'   31 | static std::vector<cv::Point3f> make_object_points_chessboard_m(\n'}
+[9.779420] (handeye_tf_calib) StderrLine: {'line': b'      |                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n'}
+[9.819245] (handeye_tf_calib) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/handeye_tf_node.dir/build.make:76\xef\xbc\x9aCMakeFiles/handeye_tf_node.dir/src/handeye_tf_node.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[9.819536] (handeye_tf_calib) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137\xef\xbc\x9aCMakeFiles/handeye_tf_node.dir/all] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[9.819635] (handeye_tf_calib) StderrLine: {'line': b'gmake: *** [Makefile:146\xef\xbc\x9aall] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[9.821429] (handeye_tf_calib) CommandEnded: {'returncode': 2}
+[9.822662] (-) TimerEvent: {}
+[9.829407] (handeye_tf_calib) JobEnded: {'identifier': 'handeye_tf_calib', 'rc': 2}
+[9.840201] (-) EventReactorShutdown: {}

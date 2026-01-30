@@ -1,0 +1,13 @@
+/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp: In function ‘void mouse_callback(int, int, int, int, void*)’:
+/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:58:43: warning: unused parameter ‘x’ [-Wunused-parameter]
+   58 | static void mouse_callback(int event, int x, int y, int flags, void* userdata)
+      |                                       ~~~~^
+/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:58:50: warning: unused parameter ‘y’ [-Wunused-parameter]
+   58 | static void mouse_callback(int event, int x, int y, int flags, void* userdata)
+      |                                              ~~~~^
+/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:58:57: warning: unused parameter ‘flags’ [-Wunused-parameter]
+   58 | static void mouse_callback(int event, int x, int y, int flags, void* userdata)
+      |                                                     ~~~~^~~~~
+/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:58:70: warning: unused parameter ‘userdata’ [-Wunused-parameter]
+   58 | static void mouse_callback(int event, int x, int y, int flags, void* userdata)
+      |                                                                ~~~~~~^~~~~~~~

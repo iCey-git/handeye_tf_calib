@@ -1,0 +1,256 @@
+[0.000000] (-) TimerEvent: {}
+[0.000053] (handeye_tf_calib) JobQueued: {'identifier': 'handeye_tf_calib', 'dependencies': OrderedDict()}
+[0.000306] (handeye_tf_calib) JobStarted: {'identifier': 'handeye_tf_calib'}
+[0.007429] (handeye_tf_calib) JobProgress: {'identifier': 'handeye_tf_calib', 'progress': 'cmake'}
+[0.008083] (handeye_tf_calib) Command: {'cmd': ['/usr/bin/cmake', '/home/hj/handeye_tf_calib', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/hj/handeye_tf_calib/install/handeye_tf_calib'], 'cwd': '/home/hj/handeye_tf_calib/build/handeye_tf_calib', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'hj'), ('LC_TIME', 'zh_CN.UTF-8'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/hj/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'wayland'), ('ALLUSERSPROFILE', '/opt/MVS/MVFG'), ('GIT_ASKPASS', '/snap/code/219/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:'), ('HOME', '/home/hj'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('TERM_PROGRAM_VERSION', '1.108.1'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/219/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/hj/snap/code/common/.cache/immodules/immodules.cache'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/219/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/219/usr/share/code/code'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2418'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=61f178dcbed6bea86e1f70da697a39ee'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hj'), ('_', '/home/hj/.local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'hj'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('HISTCONTROL', 'ignorespace'), ('MVCAM_SDK_PATH', '/opt/MVS'), ('PATH', '/home/hj/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/hj/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/home/hj/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/hj:@/tmp/.ICE-unix/2418,unix/hj:/tmp/.ICE-unix/2418'), ('GTK_EXE_PREFIX', '/snap/code/219/usr'), ('MVCAM_GENICAM_CLPROTOCOL', '/opt/MVS/lib/CLProtocol'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/f0404215_2f07_4fd0_b1c3_a5b55453d4dd'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/219/usr/lib/locale'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/hj/snap/code/219/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.4ASVJ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-6626cd5d1c.sock'), ('GNOME_TERMINAL_SERVICE', ':1.130'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/hj/snap/code/219/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/hj/handeye_tf_calib/build/handeye_tf_calib'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=61f178dcbed6bea86e1f70da697a39ee'), ('XDG_DATA_DIRS', '/home/hj/snap/code/219/.local/share:/home/hj/snap/code/219:/snap/code/219/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('MVCAM_COMMON_RUNENV', '/opt/MVS/lib'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.023258] (handeye_tf_calib) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.099910] (-) TimerEvent: {}
+[0.143676] (handeye_tf_calib) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.149370] (handeye_tf_calib) StdoutLine: {'line': b'-- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.172099] (handeye_tf_calib) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.173744] (handeye_tf_calib) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.179585] (handeye_tf_calib) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.188946] (handeye_tf_calib) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.198917] (handeye_tf_calib) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.200062] (-) TimerEvent: {}
+[0.225247] (handeye_tf_calib) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.225992] (handeye_tf_calib) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.300231] (-) TimerEvent: {}
+[0.333385] (handeye_tf_calib) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.371283] (handeye_tf_calib) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[0.393596] (handeye_tf_calib) StdoutLine: {'line': b'-- Found tf2: 0.25.16 (/opt/ros/humble/share/tf2/cmake)\n'}
+[0.397872] (handeye_tf_calib) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.16 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[0.400346] (-) TimerEvent: {}
+[0.467363] (handeye_tf_calib) StdoutLine: {'line': b'-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)\n'}
+[0.474510] (handeye_tf_calib) StdoutLine: {'line': b'-- Found image_transport: 3.1.12 (/opt/ros/humble/share/image_transport/cmake)\n'}
+[0.500446] (-) TimerEvent: {}
+[0.556520] (handeye_tf_calib) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.570890] (handeye_tf_calib) StdoutLine: {'line': b'-- Generating done\n'}
+[0.576500] (handeye_tf_calib) StdoutLine: {'line': b'-- Build files have been written to: /home/hj/handeye_tf_calib/build/handeye_tf_calib\n'}
+[0.589934] (handeye_tf_calib) CommandEnded: {'returncode': 0}
+[0.590817] (handeye_tf_calib) JobProgress: {'identifier': 'handeye_tf_calib', 'progress': 'build'}
+[0.591921] (handeye_tf_calib) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/hj/handeye_tf_calib/build/handeye_tf_calib', '--', '-j16', '-l16'], 'cwd': '/home/hj/handeye_tf_calib/build/handeye_tf_calib', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'hj'), ('LC_TIME', 'zh_CN.UTF-8'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/hj/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'wayland'), ('ALLUSERSPROFILE', '/opt/MVS/MVFG'), ('GIT_ASKPASS', '/snap/code/219/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:'), ('HOME', '/home/hj'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('TERM_PROGRAM_VERSION', '1.108.1'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/219/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/hj/snap/code/common/.cache/immodules/immodules.cache'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/219/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/219/usr/share/code/code'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2418'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=61f178dcbed6bea86e1f70da697a39ee'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hj'), ('_', '/home/hj/.local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'hj'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('HISTCONTROL', 'ignorespace'), ('MVCAM_SDK_PATH', '/opt/MVS'), ('PATH', '/home/hj/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/hj/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/home/hj/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/hj:@/tmp/.ICE-unix/2418,unix/hj:/tmp/.ICE-unix/2418'), ('GTK_EXE_PREFIX', '/snap/code/219/usr'), ('MVCAM_GENICAM_CLPROTOCOL', '/opt/MVS/lib/CLProtocol'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/f0404215_2f07_4fd0_b1c3_a5b55453d4dd'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/219/usr/lib/locale'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/hj/snap/code/219/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.4ASVJ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-6626cd5d1c.sock'), ('GNOME_TERMINAL_SERVICE', ':1.130'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/hj/snap/code/219/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/hj/handeye_tf_calib/build/handeye_tf_calib'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=61f178dcbed6bea86e1f70da697a39ee'), ('XDG_DATA_DIRS', '/home/hj/snap/code/219/.local/share:/home/hj/snap/code/219:/snap/code/219/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('MVCAM_COMMON_RUNENV', '/opt/MVS/lib'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.600567] (-) TimerEvent: {}
+[0.650478] (handeye_tf_calib) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target handeye_tf_node\n'}
+[0.669896] (handeye_tf_calib) StdoutLine: {'line': b'[ 50%] Building CXX object CMakeFiles/handeye_tf_node.dir/src/handeye_tf_node.cpp.o\n'}
+[0.700839] (-) TimerEvent: {}
+[0.801097] (-) TimerEvent: {}
+[0.901285] (-) TimerEvent: {}
+[1.001504] (-) TimerEvent: {}
+[1.101803] (-) TimerEvent: {}
+[1.202072] (-) TimerEvent: {}
+[1.302271] (-) TimerEvent: {}
+[1.402499] (-) TimerEvent: {}
+[1.502745] (-) TimerEvent: {}
+[1.602967] (-) TimerEvent: {}
+[1.703260] (-) TimerEvent: {}
+[1.803512] (-) TimerEvent: {}
+[1.903748] (-) TimerEvent: {}
+[2.003966] (-) TimerEvent: {}
+[2.104148] (-) TimerEvent: {}
+[2.204391] (-) TimerEvent: {}
+[2.304596] (-) TimerEvent: {}
+[2.404792] (-) TimerEvent: {}
+[2.505033] (-) TimerEvent: {}
+[2.605332] (-) TimerEvent: {}
+[2.705546] (-) TimerEvent: {}
+[2.805755] (-) TimerEvent: {}
+[2.905954] (-) TimerEvent: {}
+[3.006171] (-) TimerEvent: {}
+[3.106465] (-) TimerEvent: {}
+[3.206749] (-) TimerEvent: {}
+[3.306989] (-) TimerEvent: {}
+[3.407189] (-) TimerEvent: {}
+[3.507381] (-) TimerEvent: {}
+[3.607595] (-) TimerEvent: {}
+[3.707830] (-) TimerEvent: {}
+[3.808086] (-) TimerEvent: {}
+[3.908346] (-) TimerEvent: {}
+[4.008615] (-) TimerEvent: {}
+[4.108832] (-) TimerEvent: {}
+[4.209056] (-) TimerEvent: {}
+[4.309332] (-) TimerEvent: {}
+[4.409577] (-) TimerEvent: {}
+[4.509802] (-) TimerEvent: {}
+[4.610036] (-) TimerEvent: {}
+[4.710411] (-) TimerEvent: {}
+[4.810663] (-) TimerEvent: {}
+[4.910994] (-) TimerEvent: {}
+[5.011310] (-) TimerEvent: {}
+[5.111516] (-) TimerEvent: {}
+[5.211745] (-) TimerEvent: {}
+[5.311953] (-) TimerEvent: {}
+[5.399460] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp: In function \xe2\x80\x98void mouse_callback(int, int, int, int, void*)\xe2\x80\x99:\n'}
+[5.399751] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:58:43: warning: unused parameter \xe2\x80\x98x\xe2\x80\x99 [-Wunused-parameter]\n'}
+[5.399856] (handeye_tf_calib) StderrLine: {'line': b'   58 | static void mouse_callback(int event, int x, int y, int flags, void* userdata)\n'}
+[5.399942] (handeye_tf_calib) StderrLine: {'line': b'      |                                       ~~~~^\n'}
+[5.400024] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:58:50: warning: unused parameter \xe2\x80\x98y\xe2\x80\x99 [-Wunused-parameter]\n'}
+[5.400106] (handeye_tf_calib) StderrLine: {'line': b'   58 | static void mouse_callback(int event, int x, int y, int flags, void* userdata)\n'}
+[5.400188] (handeye_tf_calib) StderrLine: {'line': b'      |                                              ~~~~^\n'}
+[5.400269] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:58:57: warning: unused parameter \xe2\x80\x98flags\xe2\x80\x99 [-Wunused-parameter]\n'}
+[5.400356] (handeye_tf_calib) StderrLine: {'line': b'   58 | static void mouse_callback(int event, int x, int y, int flags, void* userdata)\n'}
+[5.400442] (handeye_tf_calib) StderrLine: {'line': b'      |                                                     ~~~~^~~~~\n'}
+[5.400527] (handeye_tf_calib) StderrLine: {'line': b'/home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:58:70: warning: unused parameter \xe2\x80\x98userdata\xe2\x80\x99 [-Wunused-parameter]\n'}
+[5.400606] (handeye_tf_calib) StderrLine: {'line': b'   58 | static void mouse_callback(int event, int x, int y, int flags, void* userdata)\n'}
+[5.400693] (handeye_tf_calib) StderrLine: {'line': b'      |                                                                ~~~~~~^~~~~~~~\n'}
+[5.412090] (-) TimerEvent: {}
+[5.512284] (-) TimerEvent: {}
+[5.612486] (-) TimerEvent: {}
+[5.712802] (-) TimerEvent: {}
+[5.813295] (-) TimerEvent: {}
+[5.913582] (-) TimerEvent: {}
+[6.013759] (-) TimerEvent: {}
+[6.113961] (-) TimerEvent: {}
+[6.214187] (-) TimerEvent: {}
+[6.314413] (-) TimerEvent: {}
+[6.414711] (-) TimerEvent: {}
+[6.515348] (-) TimerEvent: {}
+[6.615571] (-) TimerEvent: {}
+[6.715817] (-) TimerEvent: {}
+[6.816044] (-) TimerEvent: {}
+[6.916396] (-) TimerEvent: {}
+[7.016691] (-) TimerEvent: {}
+[7.116904] (-) TimerEvent: {}
+[7.217105] (-) TimerEvent: {}
+[7.317322] (-) TimerEvent: {}
+[7.417608] (-) TimerEvent: {}
+[7.517955] (-) TimerEvent: {}
+[7.618260] (-) TimerEvent: {}
+[7.718482] (-) TimerEvent: {}
+[7.818816] (-) TimerEvent: {}
+[7.919205] (-) TimerEvent: {}
+[8.019670] (-) TimerEvent: {}
+[8.120292] (-) TimerEvent: {}
+[8.220597] (-) TimerEvent: {}
+[8.320990] (-) TimerEvent: {}
+[8.421280] (-) TimerEvent: {}
+[8.521578] (-) TimerEvent: {}
+[8.621836] (-) TimerEvent: {}
+[8.722043] (-) TimerEvent: {}
+[8.822237] (-) TimerEvent: {}
+[8.922442] (-) TimerEvent: {}
+[9.022646] (-) TimerEvent: {}
+[9.122857] (-) TimerEvent: {}
+[9.223365] (-) TimerEvent: {}
+[9.323673] (-) TimerEvent: {}
+[9.423886] (-) TimerEvent: {}
+[9.524283] (-) TimerEvent: {}
+[9.624503] (-) TimerEvent: {}
+[9.724788] (-) TimerEvent: {}
+[9.825223] (-) TimerEvent: {}
+[9.925577] (-) TimerEvent: {}
+[10.025941] (-) TimerEvent: {}
+[10.126232] (-) TimerEvent: {}
+[10.226487] (-) TimerEvent: {}
+[10.326835] (-) TimerEvent: {}
+[10.427075] (-) TimerEvent: {}
+[10.527284] (-) TimerEvent: {}
+[10.627554] (-) TimerEvent: {}
+[10.727795] (-) TimerEvent: {}
+[10.828207] (-) TimerEvent: {}
+[10.928492] (-) TimerEvent: {}
+[11.028813] (-) TimerEvent: {}
+[11.129202] (-) TimerEvent: {}
+[11.229465] (-) TimerEvent: {}
+[11.329742] (-) TimerEvent: {}
+[11.429965] (-) TimerEvent: {}
+[11.530207] (-) TimerEvent: {}
+[11.630436] (-) TimerEvent: {}
+[11.730629] (-) TimerEvent: {}
+[11.830891] (-) TimerEvent: {}
+[11.931168] (-) TimerEvent: {}
+[12.031408] (-) TimerEvent: {}
+[12.131692] (-) TimerEvent: {}
+[12.232164] (-) TimerEvent: {}
+[12.332376] (-) TimerEvent: {}
+[12.432585] (-) TimerEvent: {}
+[12.532739] (-) TimerEvent: {}
+[12.632905] (-) TimerEvent: {}
+[12.733059] (-) TimerEvent: {}
+[12.833214] (-) TimerEvent: {}
+[12.933488] (-) TimerEvent: {}
+[13.033737] (-) TimerEvent: {}
+[13.133909] (-) TimerEvent: {}
+[13.234157] (-) TimerEvent: {}
+[13.334422] (-) TimerEvent: {}
+[13.434816] (-) TimerEvent: {}
+[13.535138] (-) TimerEvent: {}
+[13.635420] (-) TimerEvent: {}
+[13.735688] (-) TimerEvent: {}
+[13.835906] (-) TimerEvent: {}
+[13.936192] (-) TimerEvent: {}
+[14.036405] (-) TimerEvent: {}
+[14.136934] (-) TimerEvent: {}
+[14.237195] (-) TimerEvent: {}
+[14.337388] (-) TimerEvent: {}
+[14.437614] (-) TimerEvent: {}
+[14.537874] (-) TimerEvent: {}
+[14.638250] (-) TimerEvent: {}
+[14.738526] (-) TimerEvent: {}
+[14.838744] (-) TimerEvent: {}
+[14.938986] (-) TimerEvent: {}
+[15.039298] (-) TimerEvent: {}
+[15.139546] (-) TimerEvent: {}
+[15.240176] (-) TimerEvent: {}
+[15.340465] (-) TimerEvent: {}
+[15.440806] (-) TimerEvent: {}
+[15.541099] (-) TimerEvent: {}
+[15.641318] (-) TimerEvent: {}
+[15.741560] (-) TimerEvent: {}
+[15.841901] (-) TimerEvent: {}
+[15.942180] (-) TimerEvent: {}
+[16.042438] (-) TimerEvent: {}
+[16.142647] (-) TimerEvent: {}
+[16.242925] (-) TimerEvent: {}
+[16.343203] (-) TimerEvent: {}
+[16.443507] (-) TimerEvent: {}
+[16.543722] (-) TimerEvent: {}
+[16.644255] (-) TimerEvent: {}
+[16.744551] (-) TimerEvent: {}
+[16.844748] (-) TimerEvent: {}
+[16.944945] (-) TimerEvent: {}
+[17.045273] (-) TimerEvent: {}
+[17.145634] (-) TimerEvent: {}
+[17.245965] (-) TimerEvent: {}
+[17.316946] (handeye_tf_calib) StdoutLine: {'line': b'[100%] Linking CXX executable handeye_tf_node\n'}
+[17.346086] (-) TimerEvent: {}
+[17.446493] (-) TimerEvent: {}
+[17.546740] (-) TimerEvent: {}
+[17.646944] (-) TimerEvent: {}
+[17.747190] (-) TimerEvent: {}
+[17.847426] (-) TimerEvent: {}
+[17.947651] (-) TimerEvent: {}
+[18.047877] (-) TimerEvent: {}
+[18.148091] (-) TimerEvent: {}
+[18.248357] (-) TimerEvent: {}
+[18.348619] (-) TimerEvent: {}
+[18.448894] (-) TimerEvent: {}
+[18.549096] (-) TimerEvent: {}
+[18.616656] (handeye_tf_calib) StdoutLine: {'line': b'[100%] Built target handeye_tf_node\n'}
+[18.628888] (handeye_tf_calib) CommandEnded: {'returncode': 0}
+[18.629649] (handeye_tf_calib) JobProgress: {'identifier': 'handeye_tf_calib', 'progress': 'install'}
+[18.639764] (handeye_tf_calib) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/hj/handeye_tf_calib/build/handeye_tf_calib'], 'cwd': '/home/hj/handeye_tf_calib/build/handeye_tf_calib', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'hj'), ('LC_TIME', 'zh_CN.UTF-8'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/hj/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'wayland'), ('ALLUSERSPROFILE', '/opt/MVS/MVFG'), ('GIT_ASKPASS', '/snap/code/219/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:'), ('HOME', '/home/hj'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('TERM_PROGRAM_VERSION', '1.108.1'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/219/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/hj/snap/code/common/.cache/immodules/immodules.cache'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/219/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/219/usr/share/code/code'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2418'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=61f178dcbed6bea86e1f70da697a39ee'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hj'), ('_', '/home/hj/.local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'hj'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('HISTCONTROL', 'ignorespace'), ('MVCAM_SDK_PATH', '/opt/MVS'), ('PATH', '/home/hj/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/hj/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/home/hj/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/hj:@/tmp/.ICE-unix/2418,unix/hj:/tmp/.ICE-unix/2418'), ('GTK_EXE_PREFIX', '/snap/code/219/usr'), ('MVCAM_GENICAM_CLPROTOCOL', '/opt/MVS/lib/CLProtocol'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/f0404215_2f07_4fd0_b1c3_a5b55453d4dd'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/219/usr/lib/locale'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/hj/snap/code/219/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.4ASVJ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-6626cd5d1c.sock'), ('GNOME_TERMINAL_SERVICE', ':1.130'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/hj/snap/code/219/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/hj/handeye_tf_calib/build/handeye_tf_calib'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=61f178dcbed6bea86e1f70da697a39ee'), ('XDG_DATA_DIRS', '/home/hj/snap/code/219/.local/share:/home/hj/snap/code/219:/snap/code/219/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('MVCAM_COMMON_RUNENV', '/opt/MVS/lib'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[18.649202] (-) TimerEvent: {}
+[18.649547] (handeye_tf_calib) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[18.649932] (handeye_tf_calib) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[18.650169] (handeye_tf_calib) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/lib/handeye_tf_calib/handeye_tf_node\n'}
+[18.650404] (handeye_tf_calib) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/config/handeye_tf.yaml\n'}
+[18.650559] (handeye_tf_calib) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/launch/handeye_tf.launch.py\n'}
+[18.650713] (handeye_tf_calib) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/ament_index/resource_index/package_run_dependencies/handeye_tf_calib\n'}
+[18.650862] (handeye_tf_calib) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/ament_index/resource_index/parent_prefix_path/handeye_tf_calib\n'}
+[18.651044] (handeye_tf_calib) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/environment/ament_prefix_path.sh\n'}
+[18.651187] (handeye_tf_calib) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/environment/ament_prefix_path.dsv\n'}
+[18.651375] (handeye_tf_calib) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/environment/path.sh\n'}
+[18.651514] (handeye_tf_calib) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/environment/path.dsv\n'}
+[18.651796] (handeye_tf_calib) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/local_setup.bash\n'}
+[18.651949] (handeye_tf_calib) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/local_setup.sh\n'}
+[18.652063] (handeye_tf_calib) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/local_setup.zsh\n'}
+[18.652164] (handeye_tf_calib) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/local_setup.dsv\n'}
+[18.652264] (handeye_tf_calib) StdoutLine: {'line': b'-- Symlinking: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/package.dsv\n'}
+[18.660851] (handeye_tf_calib) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/ament_index/resource_index/packages/handeye_tf_calib\n'}
+[18.661237] (handeye_tf_calib) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/cmake/handeye_tf_calibConfig.cmake\n'}
+[18.661463] (handeye_tf_calib) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/cmake/handeye_tf_calibConfig-version.cmake\n'}
+[18.661562] (handeye_tf_calib) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/package.xml\n'}
+[18.663959] (handeye_tf_calib) CommandEnded: {'returncode': 0}
+[18.681391] (handeye_tf_calib) JobEnded: {'identifier': 'handeye_tf_calib', 'rc': 0}
+[18.682051] (-) EventReactorShutdown: {}

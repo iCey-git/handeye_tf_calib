@@ -1,0 +1,29 @@
+handeye_tf_node:
+  ros__parameters:
+    image_topic: /image_raw
+    camera_info_topic: /camera_info
+
+    world_frame: odom
+    gimbal_frame: gimbal_link
+    camera_frame: camera_optical_frame
+    board_frame: calibration_board
+
+    # chessboard | circles
+    target_type: chessboard
+
+    # inner corners for chessboard, centers for circles
+    pattern_cols: 11
+    pattern_rows: 8
+
+    # sizes (mm) - internally converted to meters to match TF
+    square_size_mm: 20.0
+    center_distance_mm: 20.0
+
+    show_debug: true
+    min_samples: 20
+    tf_timeout_ms: 50
+    
+    # Set to true for automatic calibration when min_samples reached
+    auto_save_enabled: false
+
+    output_yaml: /tmp/handeye_result.yaml

@@ -1,0 +1,62 @@
+[0.011s] Invoking command in '/home/hj/handeye_tf_calib/build/handeye_tf_calib': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hj/handeye_tf_calib -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hj/handeye_tf_calib/install/handeye_tf_calib
+[0.027s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.177s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.184s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.209s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.211s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.220s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.232s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.249s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.274s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.275s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.366s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.452s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.475s] -- Found tf2: 0.25.16 (/opt/ros/humble/share/tf2/cmake)
+[0.478s] -- Found tf2_ros: 0.25.16 (/opt/ros/humble/share/tf2_ros/cmake)
+[0.530s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[0.537s] -- Found image_transport: 3.1.12 (/opt/ros/humble/share/image_transport/cmake)
+[0.611s] -- Configuring done
+[0.623s] -- Generating done
+[0.627s] -- Build files have been written to: /home/hj/handeye_tf_calib/build/handeye_tf_calib
+[0.634s] Invoked command in '/home/hj/handeye_tf_calib/build/handeye_tf_calib' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hj/handeye_tf_calib -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hj/handeye_tf_calib/install/handeye_tf_calib
+[0.636s] Invoking command in '/home/hj/handeye_tf_calib/build/handeye_tf_calib': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hj/handeye_tf_calib/build/handeye_tf_calib -- -j16 -l16
+[0.702s] Consolidate compiler generated dependencies of target handeye_tf_node
+[0.727s] [ 50%] Building CXX object CMakeFiles/handeye_tf_node.dir/src/handeye_tf_node.cpp.o
+[4.819s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp: In function ‘void mouse_callback(int, int, int, int, void*)’:
+[4.819s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:58:43: warning: unused parameter ‘x’ [-Wunused-parameter]
+[4.819s]    58 | static void mouse_callback(int event, int x, int y, int flags, void* userdata)
+[4.819s]       |                                       ~~~~^
+[4.820s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:58:50: warning: unused parameter ‘y’ [-Wunused-parameter]
+[4.820s]    58 | static void mouse_callback(int event, int x, int y, int flags, void* userdata)
+[4.820s]       |                                              ~~~~^
+[4.820s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:58:57: warning: unused parameter ‘flags’ [-Wunused-parameter]
+[4.820s]    58 | static void mouse_callback(int event, int x, int y, int flags, void* userdata)
+[4.820s]       |                                                     ~~~~^~~~~
+[4.820s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:58:70: warning: unused parameter ‘userdata’ [-Wunused-parameter]
+[4.820s]    58 | static void mouse_callback(int event, int x, int y, int flags, void* userdata)
+[4.820s]       |                                                                ~~~~~~^~~~~~~~
+[14.799s] [100%] Linking CXX executable handeye_tf_node
+[15.961s] [100%] Built target handeye_tf_node
+[15.978s] Invoked command in '/home/hj/handeye_tf_calib/build/handeye_tf_calib' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hj/handeye_tf_calib/build/handeye_tf_calib -- -j16 -l16
+[15.993s] Invoking command in '/home/hj/handeye_tf_calib/build/handeye_tf_calib': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hj/handeye_tf_calib/build/handeye_tf_calib
+[16.000s] -- Install configuration: ""
+[16.001s] -- Execute custom install script
+[16.001s] -- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/lib/handeye_tf_calib/handeye_tf_node
+[16.002s] -- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/config/handeye_tf.yaml
+[16.002s] -- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/launch/handeye_tf.launch.py
+[16.002s] -- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/ament_index/resource_index/package_run_dependencies/handeye_tf_calib
+[16.002s] -- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/ament_index/resource_index/parent_prefix_path/handeye_tf_calib
+[16.003s] -- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/environment/ament_prefix_path.sh
+[16.003s] -- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/environment/ament_prefix_path.dsv
+[16.003s] -- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/environment/path.sh
+[16.003s] -- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/environment/path.dsv
+[16.003s] -- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/local_setup.bash
+[16.003s] -- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/local_setup.sh
+[16.003s] -- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/local_setup.zsh
+[16.003s] -- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/local_setup.dsv
+[16.003s] -- Symlinking: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/package.dsv
+[16.015s] -- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/ament_index/resource_index/packages/handeye_tf_calib
+[16.015s] -- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/cmake/handeye_tf_calibConfig.cmake
+[16.015s] -- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/cmake/handeye_tf_calibConfig-version.cmake
+[16.015s] -- Up-to-date symlink: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/package.xml
+[16.017s] Invoked command in '/home/hj/handeye_tf_calib/build/handeye_tf_calib' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hj/handeye_tf_calib/build/handeye_tf_calib

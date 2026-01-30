@@ -1,0 +1,29 @@
+[0.011s] Invoking command in '/home/hj/handeye_tf_calib/build/handeye_tf_calib': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hj/handeye_tf_calib/build/handeye_tf_calib -- -j16 -l16
+[0.082s] Consolidate compiler generated dependencies of target handeye_tf_node
+[0.100s] [ 50%] Building CXX object CMakeFiles/handeye_tf_node.dir/src/handeye_tf_node.cpp.o
+[4.175s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp: In function ‘void mouse_callback(int, int, int, int, void*)’:
+[4.176s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:65:22: error: invalid use of incomplete type ‘class HandEyeTfNode’
+[4.176s]    65 |       g_node_instance->on_mouse_click(x, y);
+[4.176s]       |                      ^~
+[4.176s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:58:7: note: forward declaration of ‘class HandEyeTfNode’
+[4.176s]    58 | class HandEyeTfNode;
+[4.176s]       |       ^~~~~~~~~~~~~
+[4.176s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:61:50: warning: unused parameter ‘flags’ [-Wunused-parameter]
+[4.176s]    61 | void mouse_callback(int event, int x, int y, int flags, void* userdata)
+[4.176s]       |                                              ~~~~^~~~~
+[4.176s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:61:63: warning: unused parameter ‘userdata’ [-Wunused-parameter]
+[4.176s]    61 | void mouse_callback(int event, int x, int y, int flags, void* userdata)
+[4.176s]       |                                                         ~~~~~~^~~~~~~~
+[4.454s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp: In member function ‘void HandEyeTfNode::process_frame(const cv::Mat&, const ConstSharedPtr&)’:
+[4.454s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:236:48: error: ‘memory_order_rel’ is not a member of ‘std’; did you mean ‘memory_order_release’?
+[4.454s]   236 |       detection_in_progress_.store(false, std::memory_order_rel);
+[4.454s]       |                                                ^~~~~~~~~~~~~~~~
+[4.454s]       |                                                memory_order_release
+[4.455s] /home/hj/handeye_tf_calib/src/handeye_tf_node.cpp:243:46: error: ‘memory_order_rel’ is not a member of ‘std’; did you mean ‘memory_order_release’?
+[4.456s]   243 |     detection_in_progress_.store(false, std::memory_order_rel);
+[4.456s]       |                                              ^~~~~~~~~~~~~~~~
+[4.456s]       |                                              memory_order_release
+[8.986s] gmake[2]: *** [CMakeFiles/handeye_tf_node.dir/build.make:76：CMakeFiles/handeye_tf_node.dir/src/handeye_tf_node.cpp.o] 错误 1
+[8.986s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/handeye_tf_node.dir/all] 错误 2
+[8.986s] gmake: *** [Makefile:146：all] 错误 2
+[8.988s] Invoked command in '/home/hj/handeye_tf_calib/build/handeye_tf_calib' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hj/handeye_tf_calib/build/handeye_tf_calib -- -j16 -l16

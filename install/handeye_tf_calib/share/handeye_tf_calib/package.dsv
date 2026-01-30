@@ -1,0 +1,8 @@
+source;share/handeye_tf_calib/hook/cmake_prefix_path.ps1
+source;share/handeye_tf_calib/hook/cmake_prefix_path.dsv
+source;share/handeye_tf_calib/hook/cmake_prefix_path.sh
+source;share/handeye_tf_calib/local_setup.bash
+source;share/handeye_tf_calib/local_setup.dsv
+source;share/handeye_tf_calib/local_setup.ps1
+source;share/handeye_tf_calib/local_setup.sh
+source;share/handeye_tf_calib/local_setup.zsh

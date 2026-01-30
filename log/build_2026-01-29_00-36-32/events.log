@@ -1,0 +1,200 @@
+[0.000000] (-) TimerEvent: {}
+[0.000319] (handeye_tf_calib) JobQueued: {'identifier': 'handeye_tf_calib', 'dependencies': OrderedDict()}
+[0.000341] (handeye_tf_calib) JobStarted: {'identifier': 'handeye_tf_calib'}
+[0.007314] (handeye_tf_calib) JobProgress: {'identifier': 'handeye_tf_calib', 'progress': 'cmake'}
+[0.007569] (handeye_tf_calib) Command: {'cmd': ['/usr/bin/cmake', '/home/hj/handeye_tf_calib', '-DCMAKE_INSTALL_PREFIX=/home/hj/handeye_tf_calib/install/handeye_tf_calib'], 'cwd': '/home/hj/handeye_tf_calib/build/handeye_tf_calib', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'hj'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('ALLUSERSPROFILE', '/opt/MVS/MVFG'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:'), ('HOME', '/home/hj'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2418'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=61f178dcbed6bea86e1f70da697a39ee'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hj'), ('_', '/home/hj/.local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'hj'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('MVCAM_SDK_PATH', '/opt/MVS'), ('PATH', '/opt/ros/humble/bin:/home/hj/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/hj:@/tmp/.ICE-unix/2418,unix/hj:/tmp/.ICE-unix/2418'), ('MVCAM_GENICAM_CLPROTOCOL', '/opt/MVS/lib/CLProtocol'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/bed70481_2b27_40e0_b4f2_ee160c2e9a7a'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.4ASVJ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.130'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/hj/handeye_tf_calib/build/handeye_tf_calib'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=61f178dcbed6bea86e1f70da697a39ee'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('MVCAM_COMMON_RUNENV', '/opt/MVS/lib'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.099724] (-) TimerEvent: {}
+[0.108406] (handeye_tf_calib) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.194260] (handeye_tf_calib) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.199815] (-) TimerEvent: {}
+[0.203358] (handeye_tf_calib) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.286930] (handeye_tf_calib) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.296224] (handeye_tf_calib) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.296658] (handeye_tf_calib) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.297320] (handeye_tf_calib) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.299918] (-) TimerEvent: {}
+[0.301242] (handeye_tf_calib) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.376874] (handeye_tf_calib) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.386334] (handeye_tf_calib) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.386669] (handeye_tf_calib) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.387281] (handeye_tf_calib) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.391310] (handeye_tf_calib) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.400034] (-) TimerEvent: {}
+[0.500290] (-) TimerEvent: {}
+[0.517645] (handeye_tf_calib) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.587628] (handeye_tf_calib) StdoutLine: {'line': b'-- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.600422] (-) TimerEvent: {}
+[0.623259] (handeye_tf_calib) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.627184] (handeye_tf_calib) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.634195] (handeye_tf_calib) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.644762] (handeye_tf_calib) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.657672] (handeye_tf_calib) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.693020] (handeye_tf_calib) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.695273] (handeye_tf_calib) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.700495] (-) TimerEvent: {}
+[0.779204] (handeye_tf_calib) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.800730] (-) TimerEvent: {}
+[0.805807] (handeye_tf_calib) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[0.838117] (handeye_tf_calib) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.845501] (handeye_tf_calib) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[0.900962] (-) TimerEvent: {}
+[0.932847] (handeye_tf_calib) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[0.933284] (handeye_tf_calib) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.001051] (-) TimerEvent: {}
+[1.012113] (handeye_tf_calib) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.013340] (handeye_tf_calib) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.058191] (handeye_tf_calib) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[1.083851] (handeye_tf_calib) StdoutLine: {'line': b'-- Found tf2: 0.25.16 (/opt/ros/humble/share/tf2/cmake)\n'}
+[1.091462] (handeye_tf_calib) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.16 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[1.101101] (-) TimerEvent: {}
+[1.162720] (handeye_tf_calib) StdoutLine: {'line': b'-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)\n'}
+[1.171805] (handeye_tf_calib) StdoutLine: {'line': b'-- Found image_transport: 3.1.12 (/opt/ros/humble/share/image_transport/cmake)\n'}
+[1.189420] (handeye_tf_calib) StdoutLine: {'line': b'-- Found OpenCV: /usr (found version "4.5.4") \n'}
+[1.201170] (-) TimerEvent: {}
+[1.239899] (handeye_tf_calib) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.249026] (handeye_tf_calib) StdoutLine: {'line': b'-- Generating done\n'}
+[1.252123] (handeye_tf_calib) StdoutLine: {'line': b'-- Build files have been written to: /home/hj/handeye_tf_calib/build/handeye_tf_calib\n'}
+[1.258051] (handeye_tf_calib) CommandEnded: {'returncode': 0}
+[1.258542] (handeye_tf_calib) JobProgress: {'identifier': 'handeye_tf_calib', 'progress': 'build'}
+[1.259316] (handeye_tf_calib) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/hj/handeye_tf_calib/build/handeye_tf_calib', '--', '-j16', '-l16'], 'cwd': '/home/hj/handeye_tf_calib/build/handeye_tf_calib', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'hj'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('ALLUSERSPROFILE', '/opt/MVS/MVFG'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:'), ('HOME', '/home/hj'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2418'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=61f178dcbed6bea86e1f70da697a39ee'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hj'), ('_', '/home/hj/.local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'hj'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('MVCAM_SDK_PATH', '/opt/MVS'), ('PATH', '/opt/ros/humble/bin:/home/hj/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/hj:@/tmp/.ICE-unix/2418,unix/hj:/tmp/.ICE-unix/2418'), ('MVCAM_GENICAM_CLPROTOCOL', '/opt/MVS/lib/CLProtocol'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/bed70481_2b27_40e0_b4f2_ee160c2e9a7a'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.4ASVJ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.130'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/hj/handeye_tf_calib/build/handeye_tf_calib'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=61f178dcbed6bea86e1f70da697a39ee'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('MVCAM_COMMON_RUNENV', '/opt/MVS/lib'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.301325] (-) TimerEvent: {}
+[1.314313] (handeye_tf_calib) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/handeye_tf_node.dir/src/handeye_tf_node.cpp.o\x1b[0m\n'}
+[1.401402] (-) TimerEvent: {}
+[1.501677] (-) TimerEvent: {}
+[1.602080] (-) TimerEvent: {}
+[1.702455] (-) TimerEvent: {}
+[1.802803] (-) TimerEvent: {}
+[1.903150] (-) TimerEvent: {}
+[2.003511] (-) TimerEvent: {}
+[2.103792] (-) TimerEvent: {}
+[2.204024] (-) TimerEvent: {}
+[2.304271] (-) TimerEvent: {}
+[2.404468] (-) TimerEvent: {}
+[2.504679] (-) TimerEvent: {}
+[2.604920] (-) TimerEvent: {}
+[2.705138] (-) TimerEvent: {}
+[2.805326] (-) TimerEvent: {}
+[2.905527] (-) TimerEvent: {}
+[3.005770] (-) TimerEvent: {}
+[3.106027] (-) TimerEvent: {}
+[3.206289] (-) TimerEvent: {}
+[3.306511] (-) TimerEvent: {}
+[3.406741] (-) TimerEvent: {}
+[3.506972] (-) TimerEvent: {}
+[3.607384] (-) TimerEvent: {}
+[3.707781] (-) TimerEvent: {}
+[3.808202] (-) TimerEvent: {}
+[3.908461] (-) TimerEvent: {}
+[4.008838] (-) TimerEvent: {}
+[4.109123] (-) TimerEvent: {}
+[4.209574] (-) TimerEvent: {}
+[4.309926] (-) TimerEvent: {}
+[4.410166] (-) TimerEvent: {}
+[4.510394] (-) TimerEvent: {}
+[4.610632] (-) TimerEvent: {}
+[4.710845] (-) TimerEvent: {}
+[4.811181] (-) TimerEvent: {}
+[4.911442] (-) TimerEvent: {}
+[5.011696] (-) TimerEvent: {}
+[5.112025] (-) TimerEvent: {}
+[5.212533] (-) TimerEvent: {}
+[5.312816] (-) TimerEvent: {}
+[5.413161] (-) TimerEvent: {}
+[5.513556] (-) TimerEvent: {}
+[5.613923] (-) TimerEvent: {}
+[5.714396] (-) TimerEvent: {}
+[5.814849] (-) TimerEvent: {}
+[5.915200] (-) TimerEvent: {}
+[6.015649] (-) TimerEvent: {}
+[6.116119] (-) TimerEvent: {}
+[6.216562] (-) TimerEvent: {}
+[6.317005] (-) TimerEvent: {}
+[6.417468] (-) TimerEvent: {}
+[6.517817] (-) TimerEvent: {}
+[6.618217] (-) TimerEvent: {}
+[6.718588] (-) TimerEvent: {}
+[6.819015] (-) TimerEvent: {}
+[6.919523] (-) TimerEvent: {}
+[7.019828] (-) TimerEvent: {}
+[7.120292] (-) TimerEvent: {}
+[7.220522] (-) TimerEvent: {}
+[7.320796] (-) TimerEvent: {}
+[7.421154] (-) TimerEvent: {}
+[7.521404] (-) TimerEvent: {}
+[7.621654] (-) TimerEvent: {}
+[7.721987] (-) TimerEvent: {}
+[7.822304] (-) TimerEvent: {}
+[7.922529] (-) TimerEvent: {}
+[8.022747] (-) TimerEvent: {}
+[8.123086] (-) TimerEvent: {}
+[8.223455] (-) TimerEvent: {}
+[8.323842] (-) TimerEvent: {}
+[8.424233] (-) TimerEvent: {}
+[8.524467] (-) TimerEvent: {}
+[8.624870] (-) TimerEvent: {}
+[8.725233] (-) TimerEvent: {}
+[8.825575] (-) TimerEvent: {}
+[8.926041] (-) TimerEvent: {}
+[9.026440] (-) TimerEvent: {}
+[9.126924] (-) TimerEvent: {}
+[9.227383] (-) TimerEvent: {}
+[9.327608] (-) TimerEvent: {}
+[9.427872] (-) TimerEvent: {}
+[9.528191] (-) TimerEvent: {}
+[9.628413] (-) TimerEvent: {}
+[9.728735] (-) TimerEvent: {}
+[9.829074] (-) TimerEvent: {}
+[9.929405] (-) TimerEvent: {}
+[10.029769] (-) TimerEvent: {}
+[10.130116] (-) TimerEvent: {}
+[10.230480] (-) TimerEvent: {}
+[10.330856] (-) TimerEvent: {}
+[10.431182] (-) TimerEvent: {}
+[10.531532] (-) TimerEvent: {}
+[10.631890] (-) TimerEvent: {}
+[10.732231] (-) TimerEvent: {}
+[10.832599] (-) TimerEvent: {}
+[10.932868] (-) TimerEvent: {}
+[11.033242] (-) TimerEvent: {}
+[11.133643] (-) TimerEvent: {}
+[11.234015] (-) TimerEvent: {}
+[11.334368] (-) TimerEvent: {}
+[11.434627] (-) TimerEvent: {}
+[11.533171] (handeye_tf_calib) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable handeye_tf_node\x1b[0m\n'}
+[11.534705] (-) TimerEvent: {}
+[11.634921] (-) TimerEvent: {}
+[11.735302] (-) TimerEvent: {}
+[11.835647] (-) TimerEvent: {}
+[11.935999] (-) TimerEvent: {}
+[12.036343] (-) TimerEvent: {}
+[12.136591] (-) TimerEvent: {}
+[12.236959] (-) TimerEvent: {}
+[12.266420] (handeye_tf_calib) StdoutLine: {'line': b'[100%] Built target handeye_tf_node\n'}
+[12.278399] (handeye_tf_calib) CommandEnded: {'returncode': 0}
+[12.279230] (handeye_tf_calib) JobProgress: {'identifier': 'handeye_tf_calib', 'progress': 'install'}
+[12.290969] (handeye_tf_calib) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/hj/handeye_tf_calib/build/handeye_tf_calib'], 'cwd': '/home/hj/handeye_tf_calib/build/handeye_tf_calib', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'hj'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('ALLUSERSPROFILE', '/opt/MVS/MVFG'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/MVS/lib/64:/opt/MVS/lib/32:/opt/MVS/lib/64:/opt/MVS/lib/32:'), ('HOME', '/home/hj'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2418'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=61f178dcbed6bea86e1f70da697a39ee'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hj'), ('_', '/home/hj/.local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'hj'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('MVCAM_SDK_PATH', '/opt/MVS'), ('PATH', '/opt/ros/humble/bin:/home/hj/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/hj:@/tmp/.ICE-unix/2418,unix/hj:/tmp/.ICE-unix/2418'), ('MVCAM_GENICAM_CLPROTOCOL', '/opt/MVS/lib/CLProtocol'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/bed70481_2b27_40e0_b4f2_ee160c2e9a7a'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.4ASVJ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.130'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/hj/handeye_tf_calib/build/handeye_tf_calib'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=61f178dcbed6bea86e1f70da697a39ee'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('MVCAM_COMMON_RUNENV', '/opt/MVS/lib'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[12.300657] (handeye_tf_calib) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[12.300989] (handeye_tf_calib) StdoutLine: {'line': b'-- Installing: /home/hj/handeye_tf_calib/install/handeye_tf_calib/lib/handeye_tf_calib/handeye_tf_node\n'}
+[12.306388] (handeye_tf_calib) StdoutLine: {'line': b'-- Set runtime path of "/home/hj/handeye_tf_calib/install/handeye_tf_calib/lib/handeye_tf_calib/handeye_tf_node" to ""\n'}
+[12.306554] (handeye_tf_calib) StdoutLine: {'line': b'-- Installing: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/config\n'}
+[12.306752] (handeye_tf_calib) StdoutLine: {'line': b'-- Installing: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/config/handeye_tf.yaml\n'}
+[12.306893] (handeye_tf_calib) StdoutLine: {'line': b'-- Installing: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/launch\n'}
+[12.306962] (handeye_tf_calib) StdoutLine: {'line': b'-- Installing: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/launch/handeye_tf.launch.py\n'}
+[12.307019] (handeye_tf_calib) StdoutLine: {'line': b'-- Installing: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/ament_index/resource_index/package_run_dependencies/handeye_tf_calib\n'}
+[12.307139] (handeye_tf_calib) StdoutLine: {'line': b'-- Installing: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/ament_index/resource_index/parent_prefix_path/handeye_tf_calib\n'}
+[12.307385] (handeye_tf_calib) StdoutLine: {'line': b'-- Installing: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/environment/ament_prefix_path.sh\n'}
+[12.307527] (handeye_tf_calib) StdoutLine: {'line': b'-- Installing: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/environment/ament_prefix_path.dsv\n'}
+[12.307593] (handeye_tf_calib) StdoutLine: {'line': b'-- Installing: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/environment/path.sh\n'}
+[12.307650] (handeye_tf_calib) StdoutLine: {'line': b'-- Installing: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/environment/path.dsv\n'}
+[12.307703] (handeye_tf_calib) StdoutLine: {'line': b'-- Installing: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/local_setup.bash\n'}
+[12.307756] (handeye_tf_calib) StdoutLine: {'line': b'-- Installing: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/local_setup.sh\n'}
+[12.307807] (handeye_tf_calib) StdoutLine: {'line': b'-- Installing: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/local_setup.zsh\n'}
+[12.307911] (handeye_tf_calib) StdoutLine: {'line': b'-- Installing: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/local_setup.dsv\n'}
+[12.307960] (handeye_tf_calib) StdoutLine: {'line': b'-- Installing: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/package.dsv\n'}
+[12.308009] (handeye_tf_calib) StdoutLine: {'line': b'-- Installing: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/ament_index/resource_index/packages/handeye_tf_calib\n'}
+[12.308055] (handeye_tf_calib) StdoutLine: {'line': b'-- Installing: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/cmake/handeye_tf_calibConfig.cmake\n'}
+[12.308101] (handeye_tf_calib) StdoutLine: {'line': b'-- Installing: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/cmake/handeye_tf_calibConfig-version.cmake\n'}
+[12.308146] (handeye_tf_calib) StdoutLine: {'line': b'-- Installing: /home/hj/handeye_tf_calib/install/handeye_tf_calib/share/handeye_tf_calib/package.xml\n'}
+[12.309366] (handeye_tf_calib) CommandEnded: {'returncode': 0}
+[12.328879] (handeye_tf_calib) JobEnded: {'identifier': 'handeye_tf_calib', 'rc': 0}
+[12.329200] (-) EventReactorShutdown: {}
